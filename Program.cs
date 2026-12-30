@@ -24,6 +24,7 @@ static class Program
             bool dev = args.Contains("--dev");
             Scenes.Skip = dev || args.Contains("--skip-scenes");
             Scenes.Patch(game, new Harmony("pleasance.av.scenes"));
+            PatchGun(game, new Harmony("pleasance.av.gun"));
             if (dev) DevMode.Start(game, new Harmony("pleasance.av.devmode"));
             else if (File.Exists(RandoZip)) Patch(game);       // no zip: plain vanilla game
             MethodInfo entry = game.EntryPoint;
@@ -45,11 +46,45 @@ static class Program
             new[] { typeof(string), typeof(Type), typeof(bool), typeof(bool) });
         harmony.Patch(load,
             transpiler: new HarmonyMethod(typeof(Program), nameof(UseRandoZip)));
+    }
 
+    // The game assumes your first item is the gun. Only play its pickup scene for the gun.
+    static void PatchGun(Assembly game, Harmony harmony)
+    {
         Type pickup = game.GetType("OuterBeyond.THAcquireItemState", true);
         foreach (string name in new[] { "Update", "ResumePlay" })
             harmony.Patch(AccessTools.Method(pickup, name),
                 transpiler: new HarmonyMethod(typeof(Program), nameof(GunSceneOnlyForGun)));
+
+        Type trace = game.GetType("OuterBeyond.THTrace", true);
+        harmony.Patch(AccessTools.Method(trace, "RebuildInventory"),
+            transpiler: new HarmonyMethod(typeof(Program), nameof(ArmedWithAnyWeapon)));
+    }
+
+    // Fat Beam, Heat Seeker and Reverse Slicer don't count as items, so on their own they
+    // left Trace unarmed. Here GetItemCount only decides which sprite he gets.
+    static IEnumerable<CodeInstruction> ArmedWithAnyWeapon(IEnumerable<CodeInstruction> code)
+    {
+        int hits = 0;
+        foreach (CodeInstruction i in code)
+        {
+            if (i.operand is MethodInfo m && m.Name == "GetItemCount")
+            {
+                i.opcode = OpCodes.Call;
+                i.operand = AccessTools.Method(typeof(Program), nameof(ArmedCount));
+                hits++;
+            }
+            yield return i;
+        }
+        if (hits == 0) throw new InvalidOperationException("sprite choosing code not found");
+    }
+
+    static int ArmedCount(object save)
+    {
+        var s = Traverse.Create(save);
+        return s.Field("mItemCount").GetValue<int>()
+             + s.Field("mWeaponData").Property("Count").GetValue<int>()
+             + s.Field("mToolData").Property("Count").GetValue<int>();
     }
 
     // Read game data from MapRando.zip instead of the copy embedded in the exe.
@@ -71,7 +106,6 @@ static class Program
 
     static Stream OpenData(Assembly assembly, string name) => File.OpenRead(RandoZip);
 
-    // The game treats your first item as the gun. Make it check for the gun itself.
     static IEnumerable<CodeInstruction> GunSceneOnlyForGun(IEnumerable<CodeInstruction> code)
     {
         foreach (CodeInstruction i in code)
