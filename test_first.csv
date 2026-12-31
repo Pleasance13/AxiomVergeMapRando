@@ -1,0 +1,41 @@
+area,room,from,to,item_spots_opened,rooms_opened,expected_items
+Area4,Foothills,bottom-0,right-1,1,2,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat
+Area2,EntranceRoom1,top-0,left-9,1,1,Gun Nova Drill
+Area2,EntranceRoom1,top-0,left-11,1,1,Gun Nova Drill
+Area2,GreenFungus1,left-0,bottom-0,1,1,Gun Nova Drill Kilver AddressDisruptor1
+Area2,Chasms,left-0,item:Lore,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone
+Area7,Area6Entrance,right-1,item:RangeNode,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password AddressDisruptor2 Grapple ExtendedDroneLaunch Labcoat AddressBombs
+Area7,Area6Entrance,right-1,item:Shards,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password AddressDisruptor2 Grapple ExtendedDroneLaunch Labcoat AddressBombs
+Area7,Area6Entrance,right-1,item:TendrilsBottom,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password AddressDisruptor2 Grapple ExtendedDroneLaunch Labcoat AddressBombs
+Area7,Area6Entrance,right-1,item:HealthNodeFragment,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password AddressDisruptor2 Grapple ExtendedDroneLaunch Labcoat AddressBombs
+Area2,Prison1,left-0,item:Lore,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat
+Area3,SteamRoom2,left-0,item:RangeNode,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat
+Area5,Area7Entrance,bottom-0,item:Lore,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password AddressDisruptor2 Grapple ExtendedDroneLaunch Labcoat
+Area4,Cavern Access,left-0,item:HealthNodeFragment,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password
+Area2,DeepCavern,right-0,item:PowerNodeFragment,1,0,Gun Nova Drill Kilver AddressDisruptor1
+Area7,HangarBasementEntrance,right-2,item:Lore,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password AddressDisruptor2 Grapple ExtendedDroneLaunch Labcoat
+Area3,ArterialShaft,left-0,item:HealthNodeFragment,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone
+Area5,Area1Entrance,left-0,item:Lore,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password AddressDisruptor2 Grapple
+Area7,Hangar,left-1,item:GlitchBomb,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password AddressDisruptor2 Grapple ExtendedDroneLaunch Labcoat
+Area1,SecretChamber,right-1,item:HealthNodeFragment,1,0,Gun Nova Drill Kilver AddressDisruptor1
+Area2,AtticAccess,bottom-0,right-0,1,0,Gun Nova Drill Kilver
+Area3,ArterialFiltration,right-2,item:HealthNodeFragment,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat
+Area3,BossRoom,left-1,item:HealthNode,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat
+Area3,ArterialAccess,right-0,item:SizeNode,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat
+Area1,Area5Entrance,left-0,item:PowerNodeFragment,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password AddressDisruptor2 Grapple ExtendedDroneLaunch Labcoat
+Area3,CentralAccess,left-1,item:HealthNodeFragment,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump
+Area4,High Jump Access,right-1,item:FireWall,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump
+Area1,ReflectorRoom,bottom-0,item:HealthNode,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password AddressDisruptor2 Grapple ExtendedDroneLaunch Labcoat AddressBombs
+Area4,Foothills,bottom-0,top-3,0,8,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat
+Area4,Mountain Slope,bottom-2,top-4,1,2,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password
+Area4,Ice Crags,bottom-1,right-5,2,5,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password AddressDisruptor2 Grapple
+Area4,Ice Crags,right-5,top-3,1,3,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password AddressDisruptor2 Grapple
+Area4,Mountain Slope,right-2,item:HealthNodeFragment,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password
+Area4,Mountain Slope,right-2,item:IonBeam,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password
+Area4,Ice Crags,right-5,item:Lore,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password AddressDisruptor2 Grapple
+Area4,Ice Crags,right-5,item:PowerNodeFragment,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password AddressDisruptor2 Grapple
+Area4,Area8Entrance,bottom-0,item:Lore,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password AddressDisruptor2 Grapple ExtendedDroneLaunch Labcoat
+Area4,LairVestibule,right-1,item:HealthNodeFragment,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password AddressDisruptor2
+Area7,Area6Entrance,right-1,top-7,0,7,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password AddressDisruptor2 Grapple ExtendedDroneLaunch Labcoat AddressBombs
+Area7,WestTowerLevel1,left-1,item:PowerNodeFragment,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password AddressDisruptor2 Grapple ExtendedDroneLaunch Labcoat AddressBombs DroneTeleport
+Area7,DistortionFieldRoom,right-0,item:HealthNode,1,0,Gun Nova Drill Kilver AddressDisruptor1 HighJump Trenchcoat Drone Password AddressDisruptor2 Grapple ExtendedDroneLaunch Labcoat AddressBombs DroneTeleport

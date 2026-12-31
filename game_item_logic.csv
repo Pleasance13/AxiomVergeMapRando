@@ -1,0 +1,126 @@
+area,room,item,id,normal,advanced_extra,masochist_extra
+Eribu,Room2,DataDisruptor,1,none,,
+Eribu,Room10,Nova,2,Gun,Drill,Grapple
+Eribu,Room11,SizeNode1,3,Nova | Drone | Grapple | Trenchcoat | RedCoat,,
+Eribu,DrillRoom,Drill,4,Nova | Gun+Grapple | Gun+Drone | Drill+Trenchcoat | RedCoat,HighJump+RedCoat,Grapple
+Eribu,DrillSecret,PowerNode1,5,Nova+Drill | Drone | Drill+Grapple | Drill+Trenchcoat | RedCoat,,
+Eribu,Room13,MultiDisruptor,6,Nova+Drill | Drone | Drill+Grapple | Drill+Trenchcoat | RedCoat,,
+Eribu,Room24,HealthNode1,7,Drill | RedCoat,,Grapple
+Absu,EntranceRoom1,HealthNodeFragment1,8,Drill | RedCoat,,
+Absu,ElsenovaRoom,Kilver,9,Drill | RedCoat,,Grapple
+Absu,Ventilation,HealthNodeFragment4,10,Drill+Kilver | Drill+Labcoat | Drill+Trenchcoat | RedCoat,,Drill+Grapple | Grapple+AddressBombs
+Absu,BossTreasury,AddressDisruptor1,11,Drill+Kilver | Drill+Labcoat | Drill+Trenchcoat | RedCoat,Drone+DroneTeleport,Grapple
+Eribu,SecretChamber,HealthNodeFragment2,12,Drill+AddressDisruptor1 | Drone | Drill+Trenchcoat | RedCoat,,Grapple
+Absu,DeepCavern,PowerNodeFragment7,13,Drill+Kilver+AddressDisruptor1 | Drill+AddressDisruptor1+Labcoat | Drill+AddressDisruptor1+Trenchcoat | RedCoat,,AddressDisruptor1+Grapple
+Absu,BossExit,HealthNode2,14,Drill+Kilver+AddressDisruptor1 | Drill+AddressDisruptor1+Labcoat | Drill+Trenchcoat | RedCoat,Drone+DroneTeleport,Grapple
+Absu,PurpleDiadems1,SizeNode2,15,Drill+Kilver+AddressDisruptor1 | Drill+AddressDisruptor1+Labcoat | Drill+Trenchcoat | RedCoat,Drone+DroneTeleport,Drill+Grapple | AddressDisruptor1+Grapple
+Absu,Ducks2,Note15,16,Drill+Kilver+AddressDisruptor1 | Drill+AddressDisruptor1+Labcoat | Drill+Trenchcoat | RedCoat,Drone+DroneTeleport,Grapple+Trenchcoat | Drill+Grapple
+Absu,GreenFungus1,Note24,17,Drill+Kilver+AddressDisruptor1 | Drill+AddressDisruptor1+Labcoat | Drill+Trenchcoat | RedCoat,Drone+DroneTeleport,Drill+Grapple
+Absu,FungusForest,HealthNodeFragment3,18,Drill+Kilver+AddressDisruptor1 | Drill+AddressDisruptor1+Labcoat | Drill+Trenchcoat | RedCoat,AddressDisruptor1+Drone+DroneTeleport | Labcoat+Drone+DroneTeleport | Drone+DroneTeleport+LongKilver,Drill+Grapple
+Absu,EntranceRoom2,PowerNode2,19,Drill+Kilver+AddressDisruptor1 | Drill+AddressDisruptor1+Labcoat | Drill+Trenchcoat | RedCoat,Drone+DroneTeleport,Drill+Grapple
+Kur,High Jump Room,HighJump,20,Drill+Kilver+AddressDisruptor1 | Drill+AddressDisruptor1+Labcoat | Drill+AddressDisruptor1+Trenchcoat | RedCoat,Drill+Grapple | Drill+Trenchcoat | Drone+DroneTeleport,Grapple
+Kur,High Jump Access,FireWall,21,Kilver+AddressDisruptor1+Drone | Drill+Kilver+AddressDisruptor1+HighJump | AddressDisruptor1+Labcoat+Drone | Drill+AddressDisruptor1+HighJump+Labcoat | Drill+Trenchcoat | RedCoat,Drill+Grapple | Drone+DroneTeleport,Grapple
+Zi,ArterialBypassEntrance,Note10,22,Drill+Kilver+AddressDisruptor1+HighJump | Drill+AddressDisruptor1+HighJump+Labcoat | Drill+Trenchcoat | RedCoat,Drill+Grapple | Drone+DroneTeleport,
+Zi,CentralAccess,HealthNodeFragment14,23,Drill+Kilver+AddressDisruptor1+HighJump | Drill+AddressDisruptor1+HighJump+Labcoat | Drill+Trenchcoat | RedCoat,Drill+HighJump+Grapple | Drone+DroneTeleport,Drill+Grapple
+Zi,Labcoat,GlitchTeleport,24,Drill+Kilver+AddressDisruptor1+HighJump | Drill+AddressDisruptor1+HighJump+Labcoat | Drill+Trenchcoat | RedCoat,Drill+AddressDisruptor1+Labcoat | Drill+AddressDisruptor1+HighJump+Grapple | Gun+Drone+DroneTeleport,Drill+AddressDisruptor1+Grapple
+Absu,Prison1,Note14,25,Drill+Labcoat | Drill+Trenchcoat | RedCoat,,Grapple
+Absu,Ducks1Secret3,Note7,26,Drill+Labcoat | Drill+Trenchcoat | RedCoat,,Grapple
+Absu,GreenFungus1Secret,RangeNode1,27,Drill+Kilver+AddressDisruptor1+HighJump+Labcoat | Kilver+AddressDisruptor1+Drone | Drill+Trenchcoat | RedCoat,Drone+DroneTeleport | Drone+Grapple,Grapple
+Zi,SteamRoom2,RangeNode2,28,Drill+Kilver+AddressDisruptor1+HighJump+Labcoat | Drill+Trenchcoat | RedCoat,Labcoat+Drone+DroneTeleport,Labcoat+Grapple
+Zi,Steam1Secret,TendrilsTop,29,Drill+Kilver+AddressDisruptor1+HighJump | Drill+Trenchcoat | RedCoat,Drone+DroneTeleport,HighJump+Grapple | Grapple+Trenchcoat
+Zi,ArterialFiltration,HealthNodeFragment7,30,Drill+Kilver+AddressDisruptor1+HighJump+Labcoat | Drill+Trenchcoat | RedCoat,Labcoat+Drone+DroneTeleport,Grapple
+Zi,ArterialAccess,SizeNode3,31,Drill+Kilver+AddressDisruptor1+HighJump | Drill+Kilver+AddressDisruptor1+Grapple | Drill+Trenchcoat | RedCoat,Drone+DroneTeleport,Grapple
+Zi,BossRoom,HealthNode3,32,Drill+AddressDisruptor1+HighJump+Labcoat | Drill+AddressDisruptor1+Trenchcoat,Drill+HighJump+Trenchcoat | Drill+AddressDisruptor1+HighJump+Grapple | Gun+Drone+DroneTeleport | RedCoat,AddressDisruptor1+Grapple
+Kur,EntranceRoom1,PowerNode3,33,Drill+AddressDisruptor1+HighJump+Labcoat | Drill+Trenchcoat | RedCoat,Labcoat+Drone+DroneTeleport,Grapple
+Kur,DroneRoom,DroneGun,34,Drill+AddressDisruptor1+HighJump+Labcoat | RedCoat,Drill+Trenchcoat | Labcoat+Drone+DroneTeleport,Drill+HighJump+Grapple
+Absu,EntranceSecret1,Note16,35,Drone,,
+Absu,PrisonAttic,PowerNodeFragment3,36,Drone | Drill+Grapple | RedCoat,,Drill+Trenchcoat | Grapple+Trenchcoat | Grapple+AddressBombs
+Absu,Chasms,Note28,37,Kilver+AddressDisruptor1+Drone | AddressDisruptor1+Labcoat+Drone | RedCoat,Drone+DroneTeleport,Drone+Grapple
+Absu,BossSecretAccess4,HealthNodeFragment6,38,Drill+Kilver+AddressDisruptor1+Labcoat+Grapple | Drill+Trenchcoat | RedCoat,Drone+DroneTeleport,Grapple
+Zi,ArterialShaft,HealthNodeFragment5,39,Kilver+AddressDisruptor1+Drone | AddressDisruptor1+Labcoat+Drone | Drill+Trenchcoat | RedCoat,Drone+Grapple | Drone+DroneTeleport,Grapple
+Zi,VeruskaSecret,PasswordTool,40,Kilver+AddressDisruptor1+Drone | AddressDisruptor1+Labcoat+Drone | Drill+Trenchcoat | RedCoat,Drone+Grapple | Drone+DroneTeleport,
+Zi,VeruskaBasement,Note19,41,Kilver+AddressDisruptor1+Drone | AddressDisruptor1+Labcoat+Drone | Drill+Trenchcoat | RedCoat,Drone+Grapple | Drone+DroneTeleport,
+Zi,VenousMaintenance3,Note20,42,Kilver+AddressDisruptor1+Drone | AddressDisruptor1+Labcoat+Drone | Drone+Trenchcoat | Drone+RedCoat,Drone+Grapple | Drone+DroneTeleport,
+Zi,VenousMaintenanceSecret,Voranj,43,Kilver+AddressDisruptor1+Drone | AddressDisruptor1+Labcoat+Drone | Drone+Trenchcoat | Drone+RedCoat,Drone+Grapple | Drone+DroneTeleport,
+Kur,Cavern Access,HealthNodeFragment10,44,Kilver+AddressDisruptor1+Drone | AddressDisruptor1+Labcoat+Drone | Drone+Trenchcoat | Drone+RedCoat,Drone+Grapple | Drone+DroneTeleport,
+Kur,ThornMazeSecret,VerticalSpread,45,AddressDisruptor1+HighJump+Labcoat+Drone | Drone+Trenchcoat | RedCoat,Labcoat+Drone+DroneTeleport,HighJump+Drone+Grapple
+Kur,MountainSlope,HealthNodeFragment8,46,AddressDisruptor1+HighJump+Labcoat+Drone | Drone+Trenchcoat | Drone+RedCoat,Labcoat+Drone+DroneTeleport,HighJump+Grapple | RedCoat
+Kur,AddressDisruptor2,AddressDisruptor2,47,Drill+Kilver+AddressDisruptor2 | AddressDisruptor1+Labcoat+Drone | Drone+Trenchcoat | RedCoat,Drone+Grapple | Drill+AddressDisruptor2+Grapple | Labcoat+Drone+DroneTeleport,
+Absu,PrisonAttic,PowerNodeFragment5,48,Drone+AddressDisruptor2 | Drill+HighJump+AddressDisruptor2+Trenchcoat | Drill+AddressDisruptor2+Grapple,AddressDisruptor2+RedCoat,AddressDisruptor2+Trenchcoat
+Absu,PrisonAttic,PowerNodeFragment6,49,HighJump+Drone+AddressDisruptor2 | Drone+AddressDisruptor2+ExtendedDroneLaunch | Drone+AddressDisruptor2+Trenchcoat,Drill+HighJump+AddressDisruptor2+Trenchcoat | Drill+AddressDisruptor2+Grapple+Trenchcoat | AddressDisruptor2+RedCoat,AddressDisruptor2+Grapple+Trenchcoat
+Absu,FungusShrine,InertialPulse,50,Drill+Kilver+AddressDisruptor2 | Drill+Labcoat+AddressDisruptor2 | Drill+AddressDisruptor2+Trenchcoat | RedCoat,Drone+AddressDisruptor2+DroneTeleport,Drill+AddressDisruptor2+Grapple
+Zi,EyeStalkSecret2,PowerNodeFragment8,51,Drill+Kilver+HighJump+AddressDisruptor2 | Drill+HighJump+Labcoat+AddressDisruptor2 | Drill+HighJump+Trenchcoat | Drill+AddressDisruptor2+Trenchcoat,Drill+Trenchcoat | RedCoat,Grapple
+Kur,LairVestibule,HealthNodeFragment9,52,HighJump+Labcoat+Drone+AddressDisruptor2 | Drone+AddressDisruptor2+Trenchcoat | Drone+RedCoat,Drone+Trenchcoat,
+Kur,SecretLairShortcut,HealthNode4,53,Drill+HighJump+Labcoat+AddressDisruptor2 | Drill+Trenchcoat | RedCoat,Drone+Trenchcoat+DroneTeleport | Drone+AddressDisruptor2+DroneTeleport,Grapple+Trenchcoat | HighJump+AddressDisruptor2+Grapple
+Kur,MountainBack,Grapple,54,HighJump+Labcoat+Drone+AddressDisruptor2 | Drill+Trenchcoat | RedCoat,Drone+Trenchcoat+DroneTeleport,Drone+Grapple+DroneTeleport
+Indi,Area1Entrance,Note25,55,Drone+Grapple | Drone+Trenchcoat | Drone+DroneTeleport | Drone+RedCoat,,
+Eribu,Room2B,HealthNodeFragment13,56,Drone+AddressDisruptor2+Grapple | RedCoat,Drill+AddressDisruptor2+Trenchcoat,
+Zi,Filtration,PowerNodeFragment1,57,Drill+Kilver+AddressDisruptor1+HighJump+Grapple | HighJump+Drone+Trenchcoat+ExtendedDroneLaunch | Drone+ExtendedDroneLaunch+RedCoat | Grapple+RedCoat,Drone+Trenchcoat+ExtendedDroneLaunch | Drill+AddressDisruptor1+Grapple | Drill+Drone+DroneTeleport | AddressDisruptor1+Drone+DroneTeleport,AddressDisruptor1+Grapple
+Kur,TetheredCharge,TetheredCharge,58,Drill+AddressDisruptor1+HighJump+Trenchcoat | Drill+AddressDisruptor1+Grapple+Trenchcoat | AddressDisruptor1+Drone+Trenchcoat+DroneTeleport | AddressDisruptor1+RedCoat | Drill+Trenchcoat+FatBeam | RedCoat+FatBeam,AddressDisruptor1+Labcoat+Drone+Grapple,
+Kur,Ice Crags,Note13,59,AddressDisruptor1+HighJump+Labcoat+Drone+Grapple | Drone+Grapple+Trenchcoat,HighJump+Labcoat+Drone+Grapple | Labcoat+Drone+DroneTeleport,HighJump+Drone+Grapple
+Kur,HiddenStalagmite,HealthNodeFragment12,60,AddressDisruptor1+HighJump+Labcoat+Drone+Grapple | Drone+Grapple+Trenchcoat,HighJump+Labcoat+Drone+Grapple | Labcoat+Drone+DroneTeleport,HighJump+Drone+Grapple
+Kur,MountainBack,HealthNodeFragment11,61,Drill+HighJump+Labcoat+AddressDisruptor2+Grapple | Drill+Trenchcoat | RedCoat,Drone+Trenchcoat+DroneTeleport,Drone+Grapple+DroneTeleport
+Kur,MountainBack,PowerNode4,62,Drill+HighJump+Labcoat+AddressDisruptor2+Grapple | Drill+AddressDisruptor2+Grapple+Trenchcoat | Drone+AddressDisruptor2+Trenchcoat | RedCoat,Drill+Grapple+Trenchcoat | Drone+Trenchcoat | Drill+HighJump+Trenchcoat | Drone+Trenchcoat+DroneTeleport,Drone+Grapple+DroneTeleport
+Kur,Ice Crags,Note17,63,Drill+HighJump+Labcoat+AddressDisruptor2+Grapple | Drill+AddressDisruptor2+Grapple+Trenchcoat | Drill+AddressDisruptor2+Grapple+RedCoat | Labcoat+Drone+DroneTeleport+ExtendedDroneLaunch,AddressDisruptor1+Labcoat+Drone+DroneTeleport | Drill+Labcoat+Drone+DroneTeleport,RedCoat
+Kur,Ice Crags,PowerNodeFragment14,64,Drill+HighJump+Labcoat+AddressDisruptor2+Grapple | Drill+AddressDisruptor2+Grapple+Trenchcoat | Drill+AddressDisruptor2+Grapple+RedCoat | Labcoat+Drone+DroneTeleport+ExtendedDroneLaunch,AddressDisruptor1+Labcoat+Drone+DroneTeleport | Drill+Labcoat+Drone+DroneTeleport,HighJump+RedCoat
+Kur,FlameThrowerRoom,Reflect,65,AddressDisruptor1+HighJump+Labcoat+Drone+Grapple | Drone+Grapple+Trenchcoat | Drone+Grapple+RedCoat | Labcoat+Drone+DroneTeleport,HighJump+Labcoat+Drone+Grapple | AddressDisruptor1+Labcoat+Drone+DroneTeleport | Drill+Labcoat+Drone+DroneTeleport,HighJump+Drone+Grapple
+Kur,ImprovedLaunchRoom,EnhancedLaunch,66,Drill+HighJump+Labcoat+AddressDisruptor2+Grapple | Drill+AddressDisruptor2+Grapple+Trenchcoat | Drill+AddressDisruptor2+Grapple+RedCoat | Labcoat+Drone+DroneTeleport+ExtendedDroneLaunch,Drone+Trenchcoat+DroneTeleport,Drone+Grapple+DroneTeleport | RedCoat
+Ukkin-Na,RedCoatChamber,BlackCoat,67,Drill+HighJump+Labcoat+AddressDisruptor2 | Drill+HighJump+Trenchcoat | RedCoat,Drill+Trenchcoat,Grapple
+Absu,PrisonCellarSecret,RangeNode4,68,Labcoat+Drone+AddressDisruptor2 | Drone+AddressDisruptor2+Trenchcoat | Drone+AddressDisruptor2+RedCoat | HighJump+AddressDisruptor2+RedCoat,AddressDisruptor2+Grapple+RedCoat | Drill+AddressDisruptor2+Grapple+Trenchcoat,Drill+AddressDisruptor2+Trenchcoat | Grapple
+Absu,LavaSecret,PowerNodeFragment9,69,Drill+HighJump+Trenchcoat | Drill+Grapple+Trenchcoat | RedCoat,Drill+Trenchcoat,Grapple
+Kur,Area8Entrance,Note12,70,Labcoat+Drone+DroneTeleport+ExtendedDroneLaunch | Drone+Trenchcoat+DroneTeleport+ExtendedDroneLaunch | Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,Labcoat+Drone+DroneTeleport+TeleReset | Labcoat+Drone+Grapple+DroneTeleport | Drill+HighJump+Grapple+Trenchcoat | Grapple+RedCoat,Grapple+Trenchcoat
+Eribu,Area5Entrance,PowerNodeFragment16,71,Labcoat+Drone+DroneTeleport | Drone+Trenchcoat+DroneTeleport | Drone+DroneTeleport+RedCoat | HighJump+RedCoat | Grapple+RedCoat,Drone+Grapple+Trenchcoat,
+Indi,Area7Entrance,Note9,72,Drill+Trenchcoat | RedCoat,,HighJump+Grapple | Grapple+Trenchcoat
+Ukkin-Na,HiddenItem,Note22,73,HighJump+Drone+Trenchcoat | Drone+Trenchcoat+DroneTeleport | Drone+Grapple+Trenchcoat | Drone+RedCoat,Drone+Trenchcoat,Grapple
+Ukkin-Na,RedCoatChamber,PowerNodeFragment15,74,Drill+HighJump+Trenchcoat | Drone+Trenchcoat+DroneTeleport | Drill+Grapple+Trenchcoat | RedCoat,Drill+Trenchcoat,Grapple
+Ukkin-Na,LivingRoomOfIllusion,PowerNodeFragment13,75,HighJump+Labcoat+Drone+AddressDisruptor2 | Labcoat+Drone+AddressDisruptor2+Grapple | Drone+AddressDisruptor2+Grapple+Trenchcoat | Drone+RedCoat,Drone+AddressDisruptor2+Trenchcoat,Grapple
+Ukkin-Na,BossRoom,HealthNodeFragment16,76,Drone+AddressDisruptor2+Grapple+Trenchcoat | Drone+RedCoat,Drone+Trenchcoat,Drone+Grapple | Grapple+RedCoat
+Ukkin-Na,LeftLegShaft,HealthNode5,77,Drill+HighJump+Labcoat+AddressDisruptor2 | Drill+HighJump+AddressDisruptor2+Trenchcoat | Drill+AddressDisruptor2+Grapple+Trenchcoat | RedCoat,Drill+AddressDisruptor2+Trenchcoat,Grapple
+Ukkin-Na,OpheliasAttic,Note8,78,Drill+HighJump+Labcoat+AddressDisruptor2+Grapple | Drill+Labcoat+Drone+AddressDisruptor2+DroneTeleport | Drill+HighJump+AddressDisruptor2+Trenchcoat | Drill+AddressDisruptor2+Grapple+Trenchcoat | HighJump+RedCoat,RedCoat,Drill+AddressDisruptor2+Trenchcoat | HighJump+Grapple
+Ukkin-Na,LeftLegShaft,Note23,79,Drill+HighJump+AddressDisruptor2+Trenchcoat | Drill+AddressDisruptor2+Grapple+Trenchcoat | RedCoat,Drill+AddressDisruptor2+Trenchcoat,Grapple
+Ukkin-Na,LeftLegShaft,HealthNodeFragment18,80,Drill+HighJump+AddressDisruptor2+Trenchcoat | Labcoat+Drone+AddressDisruptor2+DroneTeleport | Drill+HighJump+AddressDisruptor2+Trenchcoat | Drill+AddressDisruptor2+Grapple+Trenchcoat | RedCoat,Drill+AddressDisruptor2+Trenchcoat,Grapple
+Edin,HangarBasementEntrance,Note18,81,Drill+HighJump+Trenchcoat | RedCoat,Drill+Grapple+Trenchcoat | Drone+Trenchcoat+DroneTeleport,
+Edin,WesternHangarEntrance,Note27,82,Drill+HighJump+Trenchcoat | RedCoat,Drill+Grapple+Trenchcoat | Drone+Trenchcoat+DroneTeleport,
+Edin,Hangar,GlitchBomb,83,Drill+HighJump+Trenchcoat | RedCoat,Drill+Grapple+Trenchcoat | Drone+Trenchcoat+DroneTeleport,
+Eribu,ReflectorRoom,HealthNode9,84,HighJump+Grapple+AddressBombs | Trenchcoat+AddressBombs | HighJump+Drone+AddressBombs | Drone+AddressBombs+DroneTeleport | AddressBombs+RedCoat,,
+Eribu,Room23A,LightningGun,85,Drone+AddressBombs | AddressBombs+RedCoat,,Drone+Grapple | Grapple+RedCoat
+Absu,PrisonAttic,PowerNodeFragment4,86,Drill+Grapple+AddressBombs | Drill+HighJump+Trenchcoat+AddressBombs | AddressBombs+RedCoat | Drone+AddressBombs+DroneTeleport,Drill+Trenchcoat+AddressBombs,Grapple+AddressBombs
+Edin,HangarAttic,PowerNode5,87,Drill+HighJump+Trenchcoat+AddressBombs | Drone+Trenchcoat+AddressBombs+DroneTeleport | Drone+Trenchcoat+DroneTeleport+ExtendedDroneLaunch | HighJump+AddressBombs+RedCoat | Drone+AddressBombs+DroneTeleport+RedCoat | Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,Drone+AddressDisruptor2+Trenchcoat+DroneTeleport | Drill+Grapple+Trenchcoat+AddressBombs | AddressBombs+RedCoat | HighJump+Grapple+RedCoat,
+Edin,HangarAttic,HealthNode6,88,Drill+HighJump+Trenchcoat+AddressBombs | Drone+Trenchcoat+AddressBombs+DroneTeleport | Drone+Trenchcoat+DroneTeleport+ExtendedDroneLaunch | HighJump+AddressBombs+RedCoat | Drone+AddressBombs+DroneTeleport+RedCoat | Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,Drone+AddressDisruptor2+Trenchcoat+DroneTeleport | Drill+Grapple+Trenchcoat+AddressBombs | AddressBombs+RedCoat | HighJump+Grapple+RedCoat,
+Edin,Area6Entrance,RangeNode3,89,HighJump+Drone+Trenchcoat,Drone+Grapple+Trenchcoat | Drone+RedCoat,Drill+Grapple+Trenchcoat
+Edin,Area6Entrance,Shards,90,Drill+Trenchcoat+AddressBombs | Drill+HighJump+Labcoat+AddressBombs | Labcoat+Drone+AddressBombs+DroneTeleport,AddressBombs+RedCoat,
+Edin,Level1Secret,Note5,91,Drill+Trenchcoat+AddressBombs | RedCoat,Drill+HighJump+Labcoat+Grapple+AddressBombs | Drill+HighJump+Trenchcoat | Drill+Grapple+Trenchcoat,
+Edin,DroneTeleportRoom,DroneTeleport,92,HighJump+Drone+Trenchcoat+AddressBombs,HighJump+Drone+Trenchcoat | Drone+Grapple+Trenchcoat | Drone+RedCoat,
+Edin,WesternHangarEntrance,HealthNodeFragment19,93,Drill+HighJump+Grapple+Trenchcoat | Drone+Trenchcoat+DroneTeleport+ExtendedDroneLaunch+TeleReset | Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat+TeleReset,Drone+Trenchcoat+DroneTeleport+TeleReset | Drone+DroneTeleport+RedCoat+TeleReset | Grapple+RedCoat,Grapple+Trenchcoat
+Edin,HangarFoyer,DistortionField,94,Drone+Trenchcoat+AddressBombs+DroneTeleport+ExtendedDroneLaunch+TeleReset | Drone+AddressBombs+DroneTeleport+ExtendedDroneLaunch+RedCoat+TeleReset,,Grapple+RedCoat
+Eribu,Room2F,Note2,95,Drone+DroneTeleport,,Drone
+Absu,EntranceSecret2,DataGrenade,96,Drone+Trenchcoat+DroneTeleport | Drone+DroneTeleport+RedCoat,,
+Ukkin-Na,Peak,TriCone,97,Labcoat+Drone+DroneTeleport+ExtendedDroneLaunch+TeleReset | Drone+Trenchcoat+DroneTeleport+ExtendedDroneLaunch+TeleReset | Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat+TeleReset,,Drill+Grapple
+Edin,WestTowerLevel3,Note4,98,Drone+Trenchcoat+AddressBombs+DroneTeleport | RedCoat,Drill+Grapple+Trenchcoat,HighJump+Drone+Grapple+AddressBombs+DroneTeleport
+Edin,DistortionFieldRoom,HealthNode7,99,Drone+Trenchcoat+AddressBombs+DroneTeleport | Drone+AddressBombs+DroneTeleport+RedCoat,HighJump+Drone+Trenchcoat+DroneTeleport | Drone+Grapple+Trenchcoat+DroneTeleport | Drone+DroneTeleport+RedCoat,HighJump+Drone+Grapple+AddressBombs+DroneTeleport
+Edin,WestTowerLevel1,PowerNodeFragment17,100,Drone+Trenchcoat+AddressBombs+DroneTeleport | Drone+AddressBombs+DroneTeleport+RedCoat,HighJump+Drone+Trenchcoat+DroneTeleport | Drone+Grapple+Trenchcoat+DroneTeleport | Drone+DroneTeleport+RedCoat,HighJump+Drone+Grapple+AddressBombs+DroneTeleport
+Edin,Area6Entrance,TendrilsBottom,101,Drone+Trenchcoat+DroneTeleport+ExtendedDroneLaunch | Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,HighJump+Grapple+RedCoat,Grapple+RedCoat | HighJump+Grapple+Trenchcoat
+Edin,Area6Entrance,HealthNodeFragment20,102,Drone+Trenchcoat+DroneTeleport+ExtendedDroneLaunch | Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,Drone+Grapple+DroneTeleport+RedCoat | Drone+Trenchcoat+DroneTeleport+TeleReset | Drone+DroneTeleport+RedCoat+TeleReset,Drone+Grapple+DroneTeleport+TeleReset | HighJump+Grapple+RedCoat
+E-Kur-Mah,Area4Entrance,Note1,103,Drone+Trenchcoat+DroneTeleport+ExtendedDroneLaunch | Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,HighJump+Grapple+RedCoat,Grapple+RedCoat
+E-Kur-Mah,KeyChamber,Note3,104,Drone+Trenchcoat+DroneTeleport+ExtendedDroneLaunch | Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,Drone+Trenchcoat+DroneTeleport+TeleReset | Drone+DroneTeleport+RedCoat+TeleReset,
+E-Kur-Mah,KeyChamber,BreachSuppressor,105,Drone+Trenchcoat+DroneTeleport+ExtendedDroneLaunch | Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,Drone+Trenchcoat+DroneTeleport+TeleReset | Drone+DroneTeleport+RedCoat+TeleReset,
+E-Kur-Mah,TransitionRoom,PowerNode6,106,Drone+Trenchcoat+DroneTeleport+ExtendedDroneLaunch+SudranKey | Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,Drone+Trenchcoat+DroneTeleport+SudranKey+TeleReset | Drone+DroneTeleport+RedCoat+TeleReset,Grapple+RedCoat
+E-Kur-Mah,VerdanCavern,HealthNodeFragment17,107,Drone+Trenchcoat+DroneTeleport+ExtendedDroneLaunch+SudranKey | Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,Drone+Trenchcoat+DroneTeleport+SudranKey+TeleReset | Drone+DroneTeleport+RedCoat+TeleReset,Drone+Grapple+Trenchcoat+DroneTeleport+TeleReset | Grapple+RedCoat
+E-Kur-Mah,BreachSuppressorRoom,RedCoat,108,Drone+Trenchcoat+DroneTeleport+ExtendedDroneLaunch+SudranKey | Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,Drone+Trenchcoat+DroneTeleport+SudranKey+TeleReset | RedCoat,Drone+Grapple+Trenchcoat+DroneTeleport+TeleReset | Grapple+RedCoat
+Kur,MountainSlope,IonBeam,109,RedCoat,,
+Ukkin-Na,MadnessToInsanity,PowerNodeFragment10,110,Drill+Trenchcoat+FatBeam | RedCoat,,
+E-Kur-Mah,BreachSuppressorRoom,PowerNodeFragment18,111,Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,RedCoat,
+Mar-Uru,BiofluxShaft1,HealthNode8,112,Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,Drone+DroneTeleport+RedCoat+TeleReset,HighJump+Grapple+RedCoat
+Mar-Uru,Bioflux2Secret,PowerNodeFragment11,113,Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,Drone+DroneTeleport+RedCoat+TeleReset,HighJump+Grapple+RedCoat
+Mar-Uru,Bioflux2Secret,Note6,114,Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,Drone+DroneTeleport+RedCoat+TeleReset,HighJump+Grapple+RedCoat
+Mar-Uru,Bioflux2Secret,PowerNodeFragment12,115,Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,Drone+DroneTeleport+RedCoat+TeleReset,HighJump+Grapple+RedCoat
+Mar-Uru,HybridRoom,SizeNode4,116,Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,Drone+DroneTeleport+RedCoat+TeleReset,HighJump+Grapple+RedCoat
+Mar-Uru,BlueAndPurpleCorridor,Note26,117,Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,Drone+DroneTeleport+RedCoat+TeleReset,HighJump+Grapple+RedCoat
+Mar-Uru,SecretItem,Scythe,118,Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,Drone+DroneTeleport+RedCoat+TeleReset,HighJump+Grapple+RedCoat
+Mar-Uru,BossFoyerShaft,Note21,119,Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,Drone+DroneTeleport+RedCoat+TeleReset,HighJump+Drone+Grapple+RedCoat
+E-Kur-Mah,BasementAccess1,Note11,120,Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat,HighJump+Grapple+RedCoat,Grapple+RedCoat
+Eribu,PassCodeRoom,WallTrace,121,Drone+DroneTeleport+Password | HighJump+RedCoat+Password | Grapple+RedCoat+Password,,
+Eribu,Room14C,PowerNodeFragment2,122,Drone+DroneTeleport+Password | HighJump+RedCoat+Password | Grapple+RedCoat+Password,,Drone
+Eribu,Room2D,FlameThrower,123,Drone+DroneTeleport+RedCoat+Password,HighJump+Grapple+RedCoat+Password | Drone+AddressDisruptor2+Grapple+Trenchcoat+DroneTeleport+Password,Grapple+RedCoat+Password
+E-Kur-Mah,VerdanCavern,Swim,124,Drone+Trenchcoat+DroneTeleport+ExtendedDroneLaunch+Password | Drone+DroneTeleport+ExtendedDroneLaunch+RedCoat+Password,HighJump+Drone+Trenchcoat+DroneTeleport+Password | Drone+DroneTeleport+RedCoat+Password | HighJump+Grapple+RedCoat+Password,Grapple+RedCoat+Password
+Indi,Glitched Blurst,HealthNodeFragment15,125,Drill+AddressDisruptor2+Grapple | Drill+AddressDisruptor2+Trenchcoat | Drill+AddressDisruptor2+RedCoat | Drone+AddressDisruptor2+DroneTeleport,,

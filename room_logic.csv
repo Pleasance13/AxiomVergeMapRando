@@ -1,0 +1,1253 @@
+area,room,from,to,needs,source
+Area1,SaveRoom1,left-1,right-1,Gun,simulation
+Area1,SaveRoom1,right-1,left-1,Gun,simulation
+Area1,Room2,right-0,left-0,?,simulation
+Area1,Room2,right-0,top-0,?,simulation
+Area1,Room2,right-0,item:DataDisruptor,none,simulation
+Area1,Room2,left-0,right-0,Drill+Gun | Drill+HighJump | Drill+Trenchcoat,simulation
+Area1,Room2,left-0,top-0,none,simulation
+Area1,Room2,left-0,item:DataDisruptor,Drill,simulation
+Area1,Room2,top-0,right-0,Drill+Gun | Drill+HighJump | Drill+Trenchcoat,simulation
+Area1,Room2,top-0,left-0,none,simulation
+Area1,Room2,top-0,item:DataDisruptor,Drill,simulation
+Area1,Room3,left-0,right-0,Gun,simulation
+Area1,Room3,right-0,left-0,Gun,simulation
+Area1,Room4,left-5,right-4,none,simulation
+Area1,Room4,left-5,right-1,none,simulation
+Area1,Room4,left-5,left-1,Gun+Nova,simulation
+Area1,Room4,left-5,left-0,Drill+Gun+Nova,simulation
+Area1,Room4,left-5,right-5,none,simulation
+Area1,Room4,right-4,left-5,none,simulation
+Area1,Room4,right-4,right-1,none,simulation
+Area1,Room4,right-4,left-1,Gun+Nova,simulation
+Area1,Room4,right-4,left-0,Drill+Gun+Nova,simulation
+Area1,Room4,right-4,right-5,none,simulation
+Area1,Room4,right-1,left-5,none,simulation
+Area1,Room4,right-1,right-4,none,simulation
+Area1,Room4,right-1,left-1,Gun+Nova,simulation
+Area1,Room4,right-1,left-0,Drill+Gun+Nova,simulation
+Area1,Room4,right-1,right-5,none,simulation
+Area1,Room4,left-1,left-5,none,simulation
+Area1,Room4,left-1,right-4,none,simulation
+Area1,Room4,left-1,right-1,none,simulation
+Area1,Room4,left-1,left-0,Drill,simulation
+Area1,Room4,left-1,right-5,none,simulation
+Area1,Room4,left-0,left-5,Drill,simulation
+Area1,Room4,left-0,right-4,Drill,simulation
+Area1,Room4,left-0,right-1,Drill,simulation
+Area1,Room4,left-0,left-1,Drill,simulation
+Area1,Room4,left-0,right-5,Drill,simulation
+Area1,Room4,right-5,left-5,none,simulation
+Area1,Room4,right-5,right-4,none,simulation
+Area1,Room4,right-5,right-1,none,simulation
+Area1,Room4,right-5,left-1,Gun+Nova,simulation
+Area1,Room4,right-5,left-0,Drill+Gun+Nova,simulation
+Area1,Room6,left-0,top-2,none,simulation
+Area1,Room6,left-0,top-4,none,simulation
+Area1,Room6,top-2,left-0,none,simulation
+Area1,Room6,top-2,top-4,none,simulation
+Area1,Room6,top-4,left-0,none,simulation
+Area1,Room6,top-4,top-2,none,simulation
+Area1,Room5,left-0,right-0,Gun+Nova,known
+Area1,Room5,right-0,left-0,Gun+Nova,known
+Area1,Room9,bottom-0,top-0,none,simulation
+Area1,Room9,top-0,bottom-0,none,simulation
+Area1,Room10,bottom-0,item:Nova,none,simulation
+Area1,Room11,right-0,item:SizeNode,Gun,simulation
+Area1,Room7,bottom-0,top-0,HighJump | Trenchcoat,simulation
+Area1,Room7,top-0,bottom-0,none,simulation
+Area1,Room8,bottom-0,top-0,AddressDisruptor1+HighJump | AddressDisruptor1+Trenchcoat,simulation
+Area1,Room8,top-0,bottom-0,AddressDisruptor1,simulation
+Area1,Room12,right-0,left-0,none,simulation
+Area1,Room12,left-0,right-0,none,simulation
+Area1,Room13,right-1,top-0,Grapple+HighJump | Grapple+Trenchcoat | HighJump+RedCoat,known
+Area1,Room13,right-1,left-0,?,simulation
+Area1,Room13,right-1,item:MultiDisruptor,none,simulation
+Area1,Room13,top-0,right-1,none,simulation
+Area1,Room13,top-0,left-0,none,simulation
+Area1,Room13,top-0,item:MultiDisruptor,none,simulation
+Area1,Room13,left-0,right-1,none,simulation
+Area1,Room13,left-0,top-0,HighJump | Trenchcoat,simulation
+Area1,Room13,left-0,item:MultiDisruptor,none,simulation
+Area1,Room14,bottom-0,left-0,?,simulation
+Area1,Room14,left-0,bottom-0,?,simulation
+Area1,Room15,left-1,left-0,none,simulation
+Area1,Room15,left-1,right-0,none,simulation
+Area1,Room15,left-1,right-1,none,simulation
+Area1,Room15,left-0,left-1,none,simulation
+Area1,Room15,left-0,right-0,none,simulation
+Area1,Room15,left-0,right-1,none,simulation
+Area1,Room15,right-0,left-1,none,simulation
+Area1,Room15,right-0,left-0,none,simulation
+Area1,Room15,right-0,right-1,none,simulation
+Area1,Room15,right-1,left-1,none,simulation
+Area1,Room15,right-1,left-0,none,simulation
+Area1,Room15,right-1,right-0,none,simulation
+Area1,Room17,left-0,right-0,none,simulation
+Area1,Room17,right-0,left-0,none,simulation
+Area1,BossRoom,left-0,right-0,Gun,known
+Area1,BossRoom,right-0,left-0,Gun,known
+Area1,DrillRoom,left-0,left-1,Drill,simulation
+Area1,DrillRoom,left-0,item:Drill,none,simulation
+Area1,DrillRoom,left-1,left-0,?,simulation
+Area1,DrillRoom,left-1,item:Drill,?,simulation
+Area1,Room20,left-0,right-1,Drill,simulation
+Area1,Room20,right-1,left-0,Drill,simulation
+Area1,Area6Entrance,left-0,right-0,AddressDisruptor1,simulation
+Area1,Area6Entrance,right-0,left-0,AddressDisruptor1,simulation
+Area1,Room23,left-0,right-1,none,simulation
+Area1,Room23,left-0,bottom-0,none,simulation
+Area1,Room23,left-0,right-4,none,simulation
+Area1,Room23,left-0,left-1,?,simulation
+Area1,Room23,right-1,left-0,none,simulation
+Area1,Room23,right-1,bottom-0,none,simulation
+Area1,Room23,right-1,right-4,none,simulation
+Area1,Room23,right-1,left-1,?,simulation
+Area1,Room23,bottom-0,left-0,none,simulation
+Area1,Room23,bottom-0,right-1,none,simulation
+Area1,Room23,bottom-0,right-4,none,simulation
+Area1,Room23,bottom-0,left-1,?,simulation
+Area1,Room23,right-4,left-0,none,simulation
+Area1,Room23,right-4,right-1,none,simulation
+Area1,Room23,right-4,bottom-0,none,simulation
+Area1,Room23,right-4,left-1,?,simulation
+Area1,Room23,left-1,left-0,?,simulation
+Area1,Room23,left-1,right-1,?,simulation
+Area1,Room23,left-1,bottom-0,?,simulation
+Area1,Room23,left-1,right-4,?,simulation
+Area1,Room24,left-0,top-0,Gun,simulation
+Area1,Room24,left-0,right-0,Gun,simulation
+Area1,Room24,left-0,item:HealthNode,Gun,simulation
+Area1,Room24,top-0,left-0,Gun,simulation
+Area1,Room24,top-0,right-0,Gun,simulation
+Area1,Room24,top-0,item:HealthNode,Gun,simulation
+Area1,Room24,right-0,left-0,Gun,simulation
+Area1,Room24,right-0,top-0,Gun,simulation
+Area1,Room24,right-0,item:HealthNode,none,simulation
+Area1,EntranceRoom1,left-0,bottom-0,none,simulation
+Area1,EntranceRoom1,bottom-0,left-0,none,simulation
+Area1,SecretChamber,right-1,top-0,?,simulation
+Area1,SecretChamber,right-1,item:HealthNodeFragment,?,simulation
+Area1,SecretChamber,top-0,right-1,?,simulation
+Area1,SecretChamber,top-0,item:HealthNodeFragment,?,simulation
+Area1,ReflectorRoom,bottom-0,item:HealthNode,?,simulation
+Area1,Area5Entrance,right-0,left-0,HighJump | Trenchcoat,simulation
+Area1,Area5Entrance,right-0,item:PowerNodeFragment,?,simulation
+Area1,Area5Entrance,left-0,right-0,?,simulation
+Area1,Area5Entrance,left-0,item:PowerNodeFragment,?,simulation
+Area1,DrillSecret,right-0,left-0,Drill+HighJump | Drill+Gun+Nova | Drill+Trenchcoat,simulation
+Area1,DrillSecret,right-0,item:PowerNode,Drill+HighJump | Drill+Gun+Nova | Drill+Trenchcoat,simulation
+Area1,DrillSecret,left-0,right-0,Drill+Gun+Nova,simulation
+Area1,DrillSecret,left-0,item:PowerNode,Drill,simulation
+Area1,Room14A,left-0,right-0,?,simulation
+Area1,Room14A,right-0,left-0,?,simulation
+Area1,Room14C,right-0,left-0,Gun+Nova,simulation
+Area1,Room14C,right-0,item:PowerNodeFragment,Gun+Nova,simulation
+Area1,Room14C,left-0,right-0,none,simulation
+Area1,Room14C,left-0,item:PowerNodeFragment,none,simulation
+Area1,Room14B,right-2,right-0,?,simulation
+Area1,Room14B,right-0,right-2,none,simulation
+Area1,Room23A,right-0,item:LightningGun,?,simulation
+Area1,Room2A,right-0,left-0,AddressDisruptor1+HighJump | AddressDisruptor1+Trenchcoat,simulation
+Area1,Room2A,left-0,right-0,AddressDisruptor1+HighJump | AddressDisruptor1+Trenchcoat,simulation
+Area1,Room2B,right-1,top-0,?,simulation
+Area1,Room2B,right-1,item:HealthNodeFragment,?,simulation
+Area1,Room2B,top-0,right-1,?,simulation
+Area1,Room2B,top-0,item:HealthNodeFragment,?,simulation
+Area1,Room2C,bottom-0,top-1,?,simulation
+Area1,Room2C,top-1,bottom-0,?,simulation
+Area1,Room2D,bottom-0,item:FlameThrower,?,simulation
+Area1,Room2E,bottom-0,right-0,?,simulation
+Area1,Room2E,right-0,bottom-0,?,simulation
+Area1,Room2F,left-0,item:Lore,none,simulation
+Area1,PassCodeRoom,bottom-1,item:WallTrace,?,simulation
+Area2,DeepCavern,right-0,item:PowerNodeFragment,?,simulation
+Area2,Ventilation,left-0,top-1,Drill+HighJump | Drill+Trenchcoat,simulation
+Area2,Ventilation,left-0,right-0,Drill,simulation
+Area2,Ventilation,left-0,item:HealthNodeFragment,Drill+Gun+Nova,simulation
+Area2,Ventilation,top-1,left-0,Drill,simulation
+Area2,Ventilation,top-1,right-0,Drill,simulation
+Area2,Ventilation,top-1,item:HealthNodeFragment,Gun+Nova,simulation
+Area2,Ventilation,right-0,left-0,Drill,simulation
+Area2,Ventilation,right-0,top-1,Drill+HighJump | Drill+Trenchcoat,simulation
+Area2,Ventilation,right-0,item:HealthNodeFragment,Drill+Gun+Nova,simulation
+Area2,PinkDiatomsAccess,left-0,right-0,none,simulation
+Area2,PinkDiatomsAccess,right-0,left-0,none,simulation
+Area2,EntranceRoom1,top-0,left-1,none,simulation
+Area2,EntranceRoom1,top-0,right-3,none,simulation
+Area2,EntranceRoom1,top-0,left-7,none,simulation
+Area2,EntranceRoom1,top-0,right-7,none,simulation
+Area2,EntranceRoom1,top-0,left-9,?,simulation
+Area2,EntranceRoom1,top-0,left-11,?,simulation
+Area2,EntranceRoom1,top-0,item:HealthNodeFragment,Drill,simulation
+Area2,EntranceRoom1,left-1,top-0,Gun | HighJump | Trenchcoat,simulation
+Area2,EntranceRoom1,left-1,right-3,none,simulation
+Area2,EntranceRoom1,left-1,left-7,none,simulation
+Area2,EntranceRoom1,left-1,right-7,none,simulation
+Area2,EntranceRoom1,left-1,left-9,?,simulation
+Area2,EntranceRoom1,left-1,left-11,?,simulation
+Area2,EntranceRoom1,left-1,item:HealthNodeFragment,Drill,simulation
+Area2,EntranceRoom1,right-3,top-0,Gun | HighJump | Trenchcoat,simulation
+Area2,EntranceRoom1,right-3,left-1,none,simulation
+Area2,EntranceRoom1,right-3,left-7,none,simulation
+Area2,EntranceRoom1,right-3,right-7,none,simulation
+Area2,EntranceRoom1,right-3,left-9,?,simulation
+Area2,EntranceRoom1,right-3,left-11,?,simulation
+Area2,EntranceRoom1,right-3,item:HealthNodeFragment,Drill,simulation
+Area2,EntranceRoom1,left-7,top-0,Gun | HighJump | Trenchcoat,simulation
+Area2,EntranceRoom1,left-7,left-1,none,simulation
+Area2,EntranceRoom1,left-7,right-3,none,simulation
+Area2,EntranceRoom1,left-7,right-7,none,simulation
+Area2,EntranceRoom1,left-7,left-9,?,simulation
+Area2,EntranceRoom1,left-7,left-11,?,simulation
+Area2,EntranceRoom1,left-7,item:HealthNodeFragment,Drill,simulation
+Area2,EntranceRoom1,right-7,top-0,Gun | HighJump | Trenchcoat,simulation
+Area2,EntranceRoom1,right-7,left-1,none,simulation
+Area2,EntranceRoom1,right-7,right-3,none,simulation
+Area2,EntranceRoom1,right-7,left-7,none,simulation
+Area2,EntranceRoom1,right-7,left-9,?,simulation
+Area2,EntranceRoom1,right-7,left-11,?,simulation
+Area2,EntranceRoom1,right-7,item:HealthNodeFragment,Drill,simulation
+Area2,EntranceRoom1,left-9,top-0,?,simulation
+Area2,EntranceRoom1,left-9,left-1,?,simulation
+Area2,EntranceRoom1,left-9,right-3,?,simulation
+Area2,EntranceRoom1,left-9,left-7,?,simulation
+Area2,EntranceRoom1,left-9,right-7,?,simulation
+Area2,EntranceRoom1,left-9,left-11,?,simulation
+Area2,EntranceRoom1,left-9,item:HealthNodeFragment,?,simulation
+Area2,EntranceRoom1,left-11,top-0,?,simulation
+Area2,EntranceRoom1,left-11,left-1,?,simulation
+Area2,EntranceRoom1,left-11,right-3,?,simulation
+Area2,EntranceRoom1,left-11,left-7,?,simulation
+Area2,EntranceRoom1,left-11,right-7,?,simulation
+Area2,EntranceRoom1,left-11,left-9,?,simulation
+Area2,EntranceRoom1,left-11,item:HealthNodeFragment,?,simulation
+Area2,PinkDiatoms1,left-2,right-0,Drill,simulation
+Area2,PinkDiatoms1,left-2,right-3,none,simulation
+Area2,PinkDiatoms1,left-2,right-7,?,simulation
+Area2,PinkDiatoms1,right-0,left-2,Drill,simulation
+Area2,PinkDiatoms1,right-0,right-3,Drill,simulation
+Area2,PinkDiatoms1,right-0,right-7,?,simulation
+Area2,PinkDiatoms1,right-3,left-2,none,simulation
+Area2,PinkDiatoms1,right-3,right-0,Drill,simulation
+Area2,PinkDiatoms1,right-3,right-7,?,simulation
+Area2,PinkDiatoms1,right-7,left-2,?,simulation
+Area2,PinkDiatoms1,right-7,right-0,?,simulation
+Area2,PinkDiatoms1,right-7,right-3,?,simulation
+Area2,DiningHall,left-0,right-0,Drill,simulation
+Area2,DiningHall,right-0,left-0,Drill,simulation
+Area2,OvergrownPrison,left-1,right-3,none,simulation
+Area2,OvergrownPrison,left-1,left-3,none,simulation
+Area2,OvergrownPrison,left-1,top-0,none,simulation
+Area2,OvergrownPrison,right-3,left-1,none,simulation
+Area2,OvergrownPrison,right-3,left-3,none,simulation
+Area2,OvergrownPrison,right-3,top-0,none,simulation
+Area2,OvergrownPrison,left-3,left-1,none,simulation
+Area2,OvergrownPrison,left-3,right-3,none,simulation
+Area2,OvergrownPrison,left-3,top-0,none,simulation
+Area2,OvergrownPrison,top-0,left-1,none,simulation
+Area2,OvergrownPrison,top-0,right-3,none,simulation
+Area2,OvergrownPrison,top-0,left-3,none,simulation
+Area2,ElsenovaRoom,right-0,left-1,none,simulation
+Area2,ElsenovaRoom,right-0,item:Kilver,none,simulation
+Area2,ElsenovaRoom,left-1,right-0,none,simulation
+Area2,ElsenovaRoom,left-1,item:Kilver,none,simulation
+Area2,Prison1,right-0,left-0,Gun+Nova,simulation
+Area2,Prison1,right-0,right-2,Gun+Nova,simulation
+Area2,Prison1,right-0,item:Lore,?,simulation
+Area2,Prison1,left-0,right-0,Gun+Nova,simulation
+Area2,Prison1,left-0,right-2,Gun+Nova,simulation
+Area2,Prison1,left-0,item:Lore,?,simulation
+Area2,Prison1,right-2,right-0,none,simulation
+Area2,Prison1,right-2,left-0,none,simulation
+Area2,Prison1,right-2,item:Lore,?,simulation
+Area2,Maintenance,left-0,right-0,none,simulation
+Area2,Maintenance,right-0,left-0,none,simulation
+Area2,Storage1,left-0,top-2,none,simulation
+Area2,Storage1,left-0,bottom-0,none,simulation
+Area2,Storage1,top-2,left-0,none,simulation
+Area2,Storage1,top-2,bottom-0,none,simulation
+Area2,Storage1,bottom-0,left-0,none,simulation
+Area2,Storage1,bottom-0,top-2,none,simulation
+Area2,Storage2,bottom-0,top-1,none,simulation
+Area2,Storage2,top-1,bottom-0,none,simulation
+Area2,Ducts1,top-0,right-0,Drill,simulation
+Area2,Ducts1,top-0,bottom-0,?,simulation
+Area2,Ducts1,right-0,top-0,Drill,simulation
+Area2,Ducts1,right-0,bottom-0,Drill+Labcoat,known
+Area2,Ducts1,bottom-0,top-0,?,simulation
+Area2,Ducts1,bottom-0,right-0,?,simulation
+Area2,Ducts2,left-0,right-0,Drill,simulation
+Area2,Ducts2,left-0,item:Lore,Drill,simulation
+Area2,Ducts2,right-0,left-0,Drill,simulation
+Area2,Ducts2,right-0,item:Lore,Drill,simulation
+Area2,PurpleDiatoms1,left-2,left-1,AddressDisruptor1,known
+Area2,PurpleDiatoms1,left-2,right-0,?,simulation
+Area2,PurpleDiatoms1,left-2,bottom-1,?,simulation
+Area2,PurpleDiatoms1,left-2,top-0,?,simulation
+Area2,PurpleDiatoms1,left-2,item:SizeNode,?,simulation
+Area2,PurpleDiatoms1,left-1,left-2,none,simulation
+Area2,PurpleDiatoms1,left-1,right-0,none,simulation
+Area2,PurpleDiatoms1,left-1,bottom-1,?,simulation
+Area2,PurpleDiatoms1,left-1,top-0,Drill | HighJump | Trenchcoat,simulation
+Area2,PurpleDiatoms1,left-1,item:SizeNode,Drill,simulation
+Area2,PurpleDiatoms1,right-0,left-2,none,simulation
+Area2,PurpleDiatoms1,right-0,left-1,none,simulation
+Area2,PurpleDiatoms1,right-0,bottom-1,?,simulation
+Area2,PurpleDiatoms1,right-0,top-0,Drill | HighJump | Trenchcoat,simulation
+Area2,PurpleDiatoms1,right-0,item:SizeNode,Drill,simulation
+Area2,PurpleDiatoms1,bottom-1,left-2,?,simulation
+Area2,PurpleDiatoms1,bottom-1,left-1,?,simulation
+Area2,PurpleDiatoms1,bottom-1,right-0,?,simulation
+Area2,PurpleDiatoms1,bottom-1,top-0,?,simulation
+Area2,PurpleDiatoms1,bottom-1,item:SizeNode,?,simulation
+Area2,PurpleDiatoms1,top-0,left-2,none,simulation
+Area2,PurpleDiatoms1,top-0,left-1,none,simulation
+Area2,PurpleDiatoms1,top-0,right-0,none,simulation
+Area2,PurpleDiatoms1,top-0,bottom-1,?,simulation
+Area2,PurpleDiatoms1,top-0,item:SizeNode,Drill,simulation
+Area2,GreenFungus1,left-0,right-1,none,simulation
+Area2,GreenFungus1,left-0,bottom-0,?,simulation
+Area2,GreenFungus1,left-0,item:Lore,Drill,simulation
+Area2,GreenFungus1,right-1,left-0,none,simulation
+Area2,GreenFungus1,right-1,bottom-0,?,simulation
+Area2,GreenFungus1,right-1,item:Lore,Drill,simulation
+Area2,GreenFungus1,bottom-0,left-0,?,simulation
+Area2,GreenFungus1,bottom-0,right-1,?,simulation
+Area2,GreenFungus1,bottom-0,item:Lore,?,simulation
+Area2,Chasms,left-0,right-0,none,simulation
+Area2,Chasms,left-0,item:Lore,?,simulation
+Area2,Chasms,right-0,left-0,none,simulation
+Area2,Chasms,right-0,item:Lore,?,simulation
+Area2,GreenFungus1Secret,top-0,item:RangeNode,none,simulation
+Area2,FungusForest,left-1,left-0,none,simulation
+Area2,FungusForest,left-1,right-0,none,simulation
+Area2,FungusForest,left-1,right-1,none,simulation
+Area2,FungusForest,left-1,item:HealthNodeFragment,Drill+Gun+Nova,simulation
+Area2,FungusForest,left-0,left-1,none,simulation
+Area2,FungusForest,left-0,right-0,none,simulation
+Area2,FungusForest,left-0,right-1,none,simulation
+Area2,FungusForest,left-0,item:HealthNodeFragment,Drill+Gun+Nova,simulation
+Area2,FungusForest,right-0,left-1,none,simulation
+Area2,FungusForest,right-0,left-0,none,simulation
+Area2,FungusForest,right-0,right-1,none,simulation
+Area2,FungusForest,right-0,item:HealthNodeFragment,Drill+Gun+Nova,simulation
+Area2,FungusForest,right-1,left-1,none,simulation
+Area2,FungusForest,right-1,left-0,none,simulation
+Area2,FungusForest,right-1,right-0,none,simulation
+Area2,FungusForest,right-1,item:HealthNodeFragment,Drill+Gun+Nova,simulation
+Area2,FungusShrine,left-1,item:InertialPulse,AddressDisruptor1+Drill+HighJump | AddressDisruptor1+Drill+Trenchcoat,simulation
+Area2,VineShaft,left-0,right-2,none,simulation
+Area2,VineShaft,right-2,left-0,none,simulation
+Area2,EntranceRoom2,left-0,right-1,none,simulation
+Area2,EntranceRoom2,left-0,item:PowerNode,Drill,simulation
+Area2,EntranceRoom2,right-1,left-0,none,simulation
+Area2,EntranceRoom2,right-1,item:PowerNode,Drill,simulation
+Area2,PurpleDiatoms1HiddenAccess1,top-0,right-0,none,simulation
+Area2,PurpleDiatoms1HiddenAccess1,right-0,top-0,none,simulation
+Area2,PurpleDiatoms1HiddenAccess2,left-0,right-1,?,simulation
+Area2,PurpleDiatoms1HiddenAccess2,right-1,left-0,?,simulation
+Area2,LavaTunnel,left-0,right-0,none,simulation
+Area2,LavaTunnel,right-0,left-0,none,simulation
+Area2,LavaSecret,left-0,item:PowerNodeFragment,none,simulation
+Area2,PrisonCellar,top-0,left-0,?,simulation
+Area2,PrisonCellar,left-0,top-0,?,simulation
+Area2,PrisonCellarSecret,bottom-0,item:RangeNode,none,simulation
+Area2,Ducts1Secret1,top-0,left-1,none,simulation
+Area2,Ducts1Secret1,left-1,top-0,none,simulation
+Area2,Ducts1Secret3,right-0,item:Lore,none,simulation
+Area2,PinkDiatoms2,left-0,bottom-1,none,simulation
+Area2,PinkDiatoms2,left-0,top-2,AddressDisruptor1,simulation
+Area2,PinkDiatoms2,bottom-1,left-0,none,simulation
+Area2,PinkDiatoms2,bottom-1,top-2,AddressDisruptor1,simulation
+Area2,PinkDiatoms2,top-2,left-0,AddressDisruptor1,simulation
+Area2,PinkDiatoms2,top-2,bottom-1,AddressDisruptor1,simulation
+Area2,BossAccessShaft,bottom-0,top-0,none,simulation
+Area2,BossAccessShaft,top-0,bottom-0,none,simulation
+Area2,BossFoyer,bottom-0,left-0,none,simulation
+Area2,BossFoyer,bottom-0,right-0,none,simulation
+Area2,BossFoyer,left-0,bottom-0,none,simulation
+Area2,BossFoyer,left-0,right-0,none,simulation
+Area2,BossFoyer,right-0,bottom-0,none,simulation
+Area2,BossFoyer,right-0,left-0,none,simulation
+Area2,BossRoom,left-0,bottom-1,?,simulation
+Area2,BossRoom,bottom-1,left-0,?,simulation
+Area2,BossTreasury,top-1,right-1,?,simulation
+Area2,BossTreasury,top-1,item:AddressDisruptor1,none,simulation
+Area2,BossTreasury,right-1,top-1,?,simulation
+Area2,BossTreasury,right-1,item:AddressDisruptor1,none,simulation
+Area2,BossExit,top-0,bottom-0,none,simulation
+Area2,BossExit,top-0,item:HealthNode,none,simulation
+Area2,BossExit,bottom-0,top-0,HighJump | Trenchcoat,simulation
+Area2,BossExit,bottom-0,item:HealthNode,none,simulation
+Area2,BossSecretAccess1,left-0,bottom-0,none,simulation
+Area2,BossSecretAccess1,left-0,top-1,?,simulation
+Area2,BossSecretAccess1,bottom-0,left-0,none,simulation
+Area2,BossSecretAccess1,bottom-0,top-1,?,simulation
+Area2,BossSecretAccess1,top-1,left-0,none,simulation
+Area2,BossSecretAccess1,top-1,bottom-0,none,simulation
+Area2,BossSecretAccess4,left-0,item:HealthNodeFragment,none,simulation
+Area2,AtticAccess,bottom-0,right-0,?,simulation
+Area2,AtticAccess,right-0,bottom-0,none,simulation
+Area2,PrisonAttic,left-0,bottom-3,AddressDisruptor1,simulation
+Area2,PrisonAttic,left-0,item:PowerNodeFragment,none,simulation
+Area2,PrisonAttic,bottom-3,left-0,?,simulation
+Area2,PrisonAttic,bottom-3,item:PowerNodeFragment,?,simulation
+Area2,Ducts1Secret2,right-0,left-1,none,simulation
+Area2,Ducts1Secret2,left-1,right-0,none,simulation
+Area2,Area5Entrance,right-0,top-0,HighJump | Trenchcoat,simulation
+Area2,Area5Entrance,right-0,right-2,?,simulation
+Area2,Area5Entrance,top-0,right-0,HighJump | Trenchcoat,simulation
+Area2,Area5Entrance,top-0,right-2,?,simulation
+Area2,Area5Entrance,right-2,right-0,?,simulation
+Area2,Area5Entrance,right-2,top-0,?,simulation
+Area2,BossSecretAccess2,bottom-0,top-0,?,simulation
+Area2,BossSecretAccess2,top-0,bottom-0,none,simulation
+Area2,BossSecretAccess3,left-0,bottom-1,none,simulation
+Area2,BossSecretAccess3,bottom-1,left-0,none,simulation
+Area2,EntranceSecret1,right-0,item:Lore,none,simulation
+Area2,EntranceSecret2,right-0,item:DataGrenade,none,simulation
+Area3,SaveRoom1,left-1,right-1,none,simulation
+Area3,SaveRoom1,right-1,left-1,none,simulation
+Area3,CentralTube,left-6,right-3,none,simulation
+Area3,CentralTube,left-6,left-3,AddressDisruptor1+HighJump | AddressDisruptor1+Trenchcoat,simulation
+Area3,CentralTube,left-6,top-0,HighJump | Trenchcoat,simulation
+Area3,CentralTube,right-3,left-6,none,simulation
+Area3,CentralTube,right-3,left-3,AddressDisruptor1+HighJump | AddressDisruptor1+Trenchcoat,simulation
+Area3,CentralTube,right-3,top-0,HighJump | Trenchcoat,simulation
+Area3,CentralTube,left-3,left-6,AddressDisruptor1,simulation
+Area3,CentralTube,left-3,right-3,AddressDisruptor1,simulation
+Area3,CentralTube,left-3,top-0,AddressDisruptor1+HighJump | AddressDisruptor1+Trenchcoat,simulation
+Area3,CentralTube,top-0,left-6,none,simulation
+Area3,CentralTube,top-0,right-3,none,simulation
+Area3,CentralTube,top-0,left-3,AddressDisruptor1+HighJump | AddressDisruptor1+Trenchcoat,simulation
+Area3,BossRoom,left-1,right-1,?,simulation
+Area3,BossRoom,left-1,right-0,?,simulation
+Area3,BossRoom,left-1,item:HealthNode,?,simulation
+Area3,BossRoom,right-1,left-1,?,simulation
+Area3,BossRoom,right-1,right-0,?,simulation
+Area3,BossRoom,right-1,item:HealthNode,?,simulation
+Area3,BossRoom,right-0,left-1,?,simulation
+Area3,BossRoom,right-0,right-1,?,simulation
+Area3,BossRoom,right-0,item:HealthNode,?,simulation
+Area3,EntranceRoom1,left-0,right-0,none,simulation
+Area3,EntranceRoom1,right-0,left-0,none,simulation
+Area3,HiddenMutants,right-1,right-0,HighJump | Trenchcoat,simulation
+Area3,HiddenMutants,right-0,right-1,none,simulation
+Area3,SteamRoom2,left-2,right-1,none,simulation
+Area3,SteamRoom2,left-2,left-0,HighJump | Trenchcoat,simulation
+Area3,SteamRoom2,left-2,item:RangeNode,?,simulation
+Area3,SteamRoom2,right-1,left-2,?,simulation
+Area3,SteamRoom2,right-1,left-0,HighJump | Trenchcoat,simulation
+Area3,SteamRoom2,right-1,item:RangeNode,?,simulation
+Area3,SteamRoom2,left-0,left-2,?,simulation
+Area3,SteamRoom2,left-0,right-1,none,simulation
+Area3,SteamRoom2,left-0,item:RangeNode,?,simulation
+Area3,CentralAccess,right-1,left-1,none,simulation
+Area3,CentralAccess,right-1,item:HealthNodeFragment,?,simulation
+Area3,CentralAccess,left-1,right-1,none,simulation
+Area3,CentralAccess,left-1,item:HealthNodeFragment,?,simulation
+Area3,ArterialAccess,left-0,right-0,none,simulation
+Area3,ArterialAccess,left-0,item:SizeNode,?,simulation
+Area3,ArterialAccess,right-0,left-0,none,simulation
+Area3,ArterialAccess,right-0,item:SizeNode,?,simulation
+Area3,ArterialShaft,left-2,right-2,none,simulation
+Area3,ArterialShaft,left-2,right-0,none,simulation
+Area3,ArterialShaft,left-2,left-0,none,simulation
+Area3,ArterialShaft,left-2,item:HealthNodeFragment,?,simulation
+Area3,ArterialShaft,right-2,left-2,none,simulation
+Area3,ArterialShaft,right-2,right-0,none,simulation
+Area3,ArterialShaft,right-2,left-0,none,simulation
+Area3,ArterialShaft,right-2,item:HealthNodeFragment,?,simulation
+Area3,ArterialShaft,right-0,left-2,none,simulation
+Area3,ArterialShaft,right-0,right-2,none,simulation
+Area3,ArterialShaft,right-0,left-0,none,simulation
+Area3,ArterialShaft,right-0,item:HealthNodeFragment,?,simulation
+Area3,ArterialShaft,left-0,left-2,none,simulation
+Area3,ArterialShaft,left-0,right-2,none,simulation
+Area3,ArterialShaft,left-0,right-0,none,simulation
+Area3,ArterialShaft,left-0,item:HealthNodeFragment,?,simulation
+Area3,Prison,left-0,left-2,none,simulation
+Area3,Prison,left-2,left-0,none,simulation
+Area3,Veruska,right-0,left-0,Drone+DroneTeleport,known
+Area3,Veruska,left-0,right-0,?,simulation
+Area3,VeruskaStorage,right-0,bottom-0,none,simulation
+Area3,VeruskaStorage,bottom-0,right-0,none,simulation
+Area3,VeruskaBasement,top-0,left-0,none,simulation
+Area3,VeruskaBasement,top-0,item:Lore,none,simulation
+Area3,VeruskaBasement,left-0,top-0,none,simulation
+Area3,VeruskaBasement,left-0,item:Lore,none,simulation
+Area3,VeruskaSecret,right-0,item:PasswordTool,none,simulation
+Area3,ArterialMain,left-0,left-3,none,simulation
+Area3,ArterialMain,left-0,right-0,none,simulation
+Area3,ArterialMain,left-3,left-0,HighJump | Trenchcoat,simulation
+Area3,ArterialMain,left-3,right-0,none,simulation
+Area3,ArterialMain,right-0,left-0,HighJump | Trenchcoat,simulation
+Area3,ArterialMain,right-0,left-3,none,simulation
+Area3,EntranceRoom2,right-0,left-0,none,simulation
+Area3,EntranceRoom2,left-0,right-0,none,simulation
+Area3,Steam1Secret,left-0,item:TendrilsTop,none,simulation
+Area3,EyeStalkTunnel,right-0,left-0,none,simulation
+Area3,EyeStalkTunnel,left-0,right-0,none,simulation
+Area3,EyeStalkSecret1,right-0,left-0,none,simulation
+Area3,EyeStalkSecret1,left-0,right-0,none,simulation
+Area3,EyeStalkSecret2,right-0,item:PowerNodeFragment,none,simulation
+Area3,ArterialFiltration,right-2,top-1,?,simulation
+Area3,ArterialFiltration,right-2,item:HealthNodeFragment,?,simulation
+Area3,ArterialFiltration,top-1,right-2,?,simulation
+Area3,ArterialFiltration,top-1,item:HealthNodeFragment,?,simulation
+Area3,ArterialBypass,right-0,left-0,none,simulation
+Area3,ArterialBypass,right-0,bottom-0,none,simulation
+Area3,ArterialBypass,left-0,right-0,none,simulation
+Area3,ArterialBypass,left-0,bottom-0,none,simulation
+Area3,ArterialBypass,bottom-0,right-0,none,simulation
+Area3,ArterialBypass,bottom-0,left-0,none,simulation
+Area3,ArterialBypassEntrance,right-0,left-0,none,simulation
+Area3,ArterialBypassEntrance,right-0,item:Lore,Drill+HighJump | Drill+Trenchcoat,simulation
+Area3,ArterialBypassEntrance,left-0,right-0,none,simulation
+Area3,ArterialBypassEntrance,left-0,item:Lore,Drill+HighJump | Drill+Trenchcoat,simulation
+Area3,UpperTube,right-2,left-0,HighJump | Trenchcoat,simulation
+Area3,UpperTube,right-2,left-2,?,simulation
+Area3,UpperTube,right-2,bottom-0,none,simulation
+Area3,UpperTube,right-2,right-0,HighJump | Trenchcoat,simulation
+Area3,UpperTube,left-0,right-2,none,simulation
+Area3,UpperTube,left-0,left-2,?,simulation
+Area3,UpperTube,left-0,bottom-0,none,simulation
+Area3,UpperTube,left-0,right-0,none,simulation
+Area3,UpperTube,left-2,right-2,?,simulation
+Area3,UpperTube,left-2,left-0,?,simulation
+Area3,UpperTube,left-2,bottom-0,?,simulation
+Area3,UpperTube,left-2,right-0,?,simulation
+Area3,UpperTube,bottom-0,right-2,HighJump | Trenchcoat,simulation
+Area3,UpperTube,bottom-0,left-0,HighJump | Trenchcoat,simulation
+Area3,UpperTube,bottom-0,left-2,?,simulation
+Area3,UpperTube,bottom-0,right-0,HighJump | Trenchcoat,simulation
+Area3,UpperTube,right-0,right-2,none,simulation
+Area3,UpperTube,right-0,left-0,none,simulation
+Area3,UpperTube,right-0,left-2,?,simulation
+Area3,UpperTube,right-0,bottom-0,none,simulation
+Area3,SaveRoom2,right-1,left-1,none,simulation
+Area3,SaveRoom2,left-1,right-1,none,simulation
+Area3,Area5Entrance,right-1,top-0,Drone+DroneTeleport | RedCoat | Grapple+HighJump | HighJump+Trenchcoat | Grapple+Trenchcoat,known
+Area3,Area5Entrance,top-0,right-1,none,simulation
+Area3,VenousFiltration,right-0,left-0,?,simulation
+Area3,VenousFiltration,left-0,right-0,?,simulation
+Area3,VenousFiltrationAccess,right-0,left-0,none,simulation
+Area3,VenousFiltrationAccess,left-0,right-0,none,simulation
+Area3,VenousMaintenanceAccess,right-0,left-0,none,simulation
+Area3,VenousMaintenanceAccess,left-0,right-0,none,simulation
+Area3,VenousMaintenance1,right-0,left-1,none,simulation
+Area3,VenousMaintenance1,left-1,right-0,none,simulation
+Area3,VenousMaintenance2,right-0,right-1,none,simulation
+Area3,VenousMaintenance2,right-0,right-2,none,simulation
+Area3,VenousMaintenance2,right-1,right-0,Drill,simulation
+Area3,VenousMaintenance2,right-1,right-2,none,simulation
+Area3,VenousMaintenance2,right-2,right-0,Drill,simulation
+Area3,VenousMaintenance2,right-2,right-1,Drill,simulation
+Area3,VenousMaintenance3,left-0,item:Lore,none,simulation
+Area3,VenousMaintenance4,left-0,right-0,none,simulation
+Area3,VenousMaintenance4,right-0,left-0,none,simulation
+Area3,VenousMaintenanceSecret,left-0,item:Voranj,none,simulation
+Area3,BossFoyer,right-0,left-0,none,simulation
+Area3,BossFoyer,left-0,right-0,none,simulation
+Area3,Filtration,left-1,left-0,?,simulation
+Area3,Filtration,left-1,right-1,?,simulation
+Area3,Filtration,left-1,item:PowerNodeFragment,?,simulation
+Area3,Filtration,left-0,left-1,?,simulation
+Area3,Filtration,left-0,right-1,?,simulation
+Area3,Filtration,left-0,item:PowerNodeFragment,?,simulation
+Area3,Filtration,right-1,left-1,?,simulation
+Area3,Filtration,right-1,left-0,?,simulation
+Area3,Filtration,right-1,item:PowerNodeFragment,?,simulation
+Area3,Labcoat,left-0,item:GlitchTeleport,HighJump | Trenchcoat,simulation
+Area3,SaveRoom3,left-1,right-1,none,simulation
+Area3,SaveRoom3,right-1,left-1,none,simulation
+Area3,SteamRoom1,left-1,right-0,none,simulation
+Area3,SteamRoom1,right-0,left-1,none,simulation
+Area4,EntranceRoom1,left-9,right-3,none,simulation
+Area4,EntranceRoom1,left-9,right-8,none,simulation
+Area4,EntranceRoom1,left-9,top-0,?,simulation
+Area4,EntranceRoom1,left-9,right-4,none,simulation
+Area4,EntranceRoom1,left-9,left-3,?,simulation
+Area4,EntranceRoom1,left-9,left-0,?,simulation
+Area4,EntranceRoom1,left-9,right-6,none,simulation
+Area4,EntranceRoom1,left-9,item:PowerNode,?,simulation
+Area4,EntranceRoom1,right-3,left-9,none,simulation
+Area4,EntranceRoom1,right-3,right-8,none,simulation
+Area4,EntranceRoom1,right-3,top-0,?,simulation
+Area4,EntranceRoom1,right-3,right-4,none,simulation
+Area4,EntranceRoom1,right-3,left-3,?,simulation
+Area4,EntranceRoom1,right-3,left-0,?,simulation
+Area4,EntranceRoom1,right-3,right-6,none,simulation
+Area4,EntranceRoom1,right-3,item:PowerNode,?,simulation
+Area4,EntranceRoom1,right-8,left-9,none,simulation
+Area4,EntranceRoom1,right-8,right-3,none,simulation
+Area4,EntranceRoom1,right-8,top-0,?,simulation
+Area4,EntranceRoom1,right-8,right-4,none,simulation
+Area4,EntranceRoom1,right-8,left-3,?,simulation
+Area4,EntranceRoom1,right-8,left-0,?,simulation
+Area4,EntranceRoom1,right-8,right-6,none,simulation
+Area4,EntranceRoom1,right-8,item:PowerNode,?,simulation
+Area4,EntranceRoom1,top-0,left-9,?,simulation
+Area4,EntranceRoom1,top-0,right-3,?,simulation
+Area4,EntranceRoom1,top-0,right-8,?,simulation
+Area4,EntranceRoom1,top-0,right-4,?,simulation
+Area4,EntranceRoom1,top-0,left-3,?,simulation
+Area4,EntranceRoom1,top-0,left-0,AddressDisruptor1,simulation
+Area4,EntranceRoom1,top-0,right-6,?,simulation
+Area4,EntranceRoom1,top-0,item:PowerNode,none,simulation
+Area4,EntranceRoom1,right-4,left-9,none,simulation
+Area4,EntranceRoom1,right-4,right-3,none,simulation
+Area4,EntranceRoom1,right-4,right-8,none,simulation
+Area4,EntranceRoom1,right-4,top-0,?,simulation
+Area4,EntranceRoom1,right-4,left-3,?,simulation
+Area4,EntranceRoom1,right-4,left-0,?,simulation
+Area4,EntranceRoom1,right-4,right-6,none,simulation
+Area4,EntranceRoom1,right-4,item:PowerNode,?,simulation
+Area4,EntranceRoom1,left-3,left-9,?,simulation
+Area4,EntranceRoom1,left-3,right-3,?,simulation
+Area4,EntranceRoom1,left-3,right-8,?,simulation
+Area4,EntranceRoom1,left-3,top-0,?,simulation
+Area4,EntranceRoom1,left-3,right-4,?,simulation
+Area4,EntranceRoom1,left-3,left-0,?,simulation
+Area4,EntranceRoom1,left-3,right-6,?,simulation
+Area4,EntranceRoom1,left-3,item:PowerNode,?,simulation
+Area4,EntranceRoom1,left-0,left-9,?,simulation
+Area4,EntranceRoom1,left-0,right-3,?,simulation
+Area4,EntranceRoom1,left-0,right-8,?,simulation
+Area4,EntranceRoom1,left-0,top-0,AddressDisruptor1,simulation
+Area4,EntranceRoom1,left-0,right-4,?,simulation
+Area4,EntranceRoom1,left-0,left-3,?,simulation
+Area4,EntranceRoom1,left-0,right-6,?,simulation
+Area4,EntranceRoom1,left-0,item:PowerNode,AddressDisruptor1,simulation
+Area4,EntranceRoom1,right-6,left-9,none,simulation
+Area4,EntranceRoom1,right-6,right-3,none,simulation
+Area4,EntranceRoom1,right-6,right-8,none,simulation
+Area4,EntranceRoom1,right-6,top-0,?,simulation
+Area4,EntranceRoom1,right-6,right-4,none,simulation
+Area4,EntranceRoom1,right-6,left-3,?,simulation
+Area4,EntranceRoom1,right-6,left-0,?,simulation
+Area4,EntranceRoom1,right-6,item:PowerNode,?,simulation
+Area4,SurfaceShaft,left-0,right-0,none,simulation
+Area4,SurfaceShaft,right-0,left-0,none,simulation
+Area4,Foothills,bottom-0,top-3,?,simulation
+Area4,Foothills,bottom-0,right-1,?,simulation
+Area4,Foothills,bottom-0,right-2,?,simulation
+Area4,Foothills,top-3,bottom-0,none,simulation
+Area4,Foothills,top-3,right-1,?,simulation
+Area4,Foothills,top-3,right-2,AddressDisruptor1,simulation
+Area4,Foothills,right-1,bottom-0,?,simulation
+Area4,Foothills,right-1,top-3,?,simulation
+Area4,Foothills,right-1,right-2,?,simulation
+Area4,Foothills,right-2,bottom-0,AddressDisruptor1+HighJump | AddressDisruptor1+Trenchcoat,simulation
+Area4,Foothills,right-2,top-3,AddressDisruptor1+HighJump | AddressDisruptor1+Trenchcoat,simulation
+Area4,Foothills,right-2,right-1,?,simulation
+Area4,Mountain Slope,bottom-2,top-4,?,simulation
+Area4,Mountain Slope,bottom-2,right-4,none,simulation
+Area4,Mountain Slope,bottom-2,right-2,?,simulation
+Area4,Mountain Slope,bottom-2,right-1,?,simulation
+Area4,Mountain Slope,bottom-2,item:HealthNodeFragment,?,simulation
+Area4,Mountain Slope,bottom-2,item:IonBeam,?,simulation
+Area4,Mountain Slope,top-4,bottom-2,none,simulation
+Area4,Mountain Slope,top-4,right-4,none,simulation
+Area4,Mountain Slope,top-4,right-2,Drill | HighJump | Trenchcoat,simulation
+Area4,Mountain Slope,top-4,right-1,HighJump | Trenchcoat,simulation
+Area4,Mountain Slope,top-4,item:HealthNodeFragment,?,simulation
+Area4,Mountain Slope,top-4,item:IonBeam,?,simulation
+Area4,Mountain Slope,right-4,bottom-2,none,simulation
+Area4,Mountain Slope,right-4,top-4,?,simulation
+Area4,Mountain Slope,right-4,right-2,?,simulation
+Area4,Mountain Slope,right-4,right-1,?,simulation
+Area4,Mountain Slope,right-4,item:HealthNodeFragment,?,simulation
+Area4,Mountain Slope,right-4,item:IonBeam,?,simulation
+Area4,Mountain Slope,right-2,bottom-2,HighJump | Trenchcoat,simulation
+Area4,Mountain Slope,right-2,top-4,?,simulation
+Area4,Mountain Slope,right-2,right-4,HighJump | Trenchcoat,simulation
+Area4,Mountain Slope,right-2,right-1,HighJump | Trenchcoat,simulation
+Area4,Mountain Slope,right-2,item:HealthNodeFragment,?,simulation
+Area4,Mountain Slope,right-2,item:IonBeam,?,simulation
+Area4,Mountain Slope,right-1,bottom-2,HighJump | Trenchcoat,simulation
+Area4,Mountain Slope,right-1,top-4,?,simulation
+Area4,Mountain Slope,right-1,right-4,HighJump | Trenchcoat,simulation
+Area4,Mountain Slope,right-1,right-2,HighJump | Trenchcoat,simulation
+Area4,Mountain Slope,right-1,item:HealthNodeFragment,?,simulation
+Area4,Mountain Slope,right-1,item:IonBeam,?,simulation
+Area4,Ice Crags,bottom-1,top-3,?,simulation
+Area4,Ice Crags,bottom-1,right-0,?,simulation
+Area4,Ice Crags,bottom-1,right-5,?,simulation
+Area4,Ice Crags,bottom-1,item:Lore,?,simulation
+Area4,Ice Crags,bottom-1,item:PowerNodeFragment,?,simulation
+Area4,Ice Crags,top-3,bottom-1,HighJump | Trenchcoat,simulation
+Area4,Ice Crags,top-3,right-0,none,simulation
+Area4,Ice Crags,top-3,right-5,?,simulation
+Area4,Ice Crags,top-3,item:Lore,?,simulation
+Area4,Ice Crags,top-3,item:PowerNodeFragment,?,simulation
+Area4,Ice Crags,right-0,bottom-1,HighJump | Trenchcoat,simulation
+Area4,Ice Crags,right-0,top-3,?,simulation
+Area4,Ice Crags,right-0,right-5,?,simulation
+Area4,Ice Crags,right-0,item:Lore,?,simulation
+Area4,Ice Crags,right-0,item:PowerNodeFragment,?,simulation
+Area4,Ice Crags,right-5,bottom-1,?,simulation
+Area4,Ice Crags,right-5,top-3,?,simulation
+Area4,Ice Crags,right-5,right-0,?,simulation
+Area4,Ice Crags,right-5,item:Lore,?,simulation
+Area4,Ice Crags,right-5,item:PowerNodeFragment,?,simulation
+Area4,Area8Entrance,bottom-0,left-2,none,simulation
+Area4,Area8Entrance,bottom-0,right-1,?,simulation
+Area4,Area8Entrance,bottom-0,item:Lore,?,simulation
+Area4,Area8Entrance,left-2,bottom-0,none,simulation
+Area4,Area8Entrance,left-2,right-1,?,simulation
+Area4,Area8Entrance,left-2,item:Lore,?,simulation
+Area4,Area8Entrance,right-1,bottom-0,?,simulation
+Area4,Area8Entrance,right-1,left-2,?,simulation
+Area4,Area8Entrance,right-1,item:Lore,?,simulation
+Area4,Katrahaska,top-0,left-1,none,simulation
+Area4,Katrahaska,left-1,top-0,HighJump | Trenchcoat,simulation
+Area4,BossRoom,left-1,right-1,?,simulation
+Area4,BossRoom,left-1,top-1,?,simulation
+Area4,BossRoom,right-1,left-1,?,simulation
+Area4,BossRoom,right-1,top-1,?,simulation
+Area4,BossRoom,top-1,left-1,?,simulation
+Area4,BossRoom,top-1,right-1,?,simulation
+Area4,Cavern Access,left-0,bottom-2,none,simulation
+Area4,Cavern Access,left-0,right-0,?,simulation
+Area4,Cavern Access,left-0,item:HealthNodeFragment,?,simulation
+Area4,Cavern Access,bottom-2,left-0,none,simulation
+Area4,Cavern Access,bottom-2,right-0,?,simulation
+Area4,Cavern Access,bottom-2,item:HealthNodeFragment,?,simulation
+Area4,Cavern Access,right-0,left-0,?,simulation
+Area4,Cavern Access,right-0,bottom-2,?,simulation
+Area4,Cavern Access,right-0,item:HealthNodeFragment,?,simulation
+Area4,High Jump Access,top-0,right-1,none,simulation
+Area4,High Jump Access,top-0,item:FireWall,?,simulation
+Area4,High Jump Access,right-1,top-0,HighJump | Trenchcoat,simulation
+Area4,High Jump Access,right-1,item:FireWall,?,simulation
+Area4,High Jump Room,left-0,right-1,Trenchcoat,known
+Area4,High Jump Room,left-0,item:HighJump,none,simulation
+Area4,High Jump Room,right-1,left-0,?,simulation
+Area4,High Jump Room,right-1,item:HighJump,?,simulation
+Area4,Thorn Maze,right-0,left-1,none,simulation
+Area4,Thorn Maze,left-1,right-0,none,simulation
+Area4,ToAddressDisruptor,bottom-1,left-0,?,simulation
+Area4,ToAddressDisruptor,left-0,bottom-1,?,simulation
+Area4,DroneRoom,left-1,left-0,Gun+HighJump+Nova | Gun+Nova+Trenchcoat,simulation
+Area4,DroneRoom,left-1,right-0,?,simulation
+Area4,DroneRoom,left-1,item:DroneGun,Gun+HighJump+Nova | Gun+Nova+Trenchcoat,simulation
+Area4,DroneRoom,left-0,left-1,Gun+Nova,simulation
+Area4,DroneRoom,left-0,right-0,?,simulation
+Area4,DroneRoom,left-0,item:DroneGun,Gun+Nova,simulation
+Area4,DroneRoom,right-0,left-1,Drill+HighJump | Drill+Trenchcoat,simulation
+Area4,DroneRoom,right-0,left-0,Drill+HighJump | Drill+Trenchcoat,simulation
+Area4,DroneRoom,right-0,item:DroneGun,Drill+HighJump | Drill+Trenchcoat,simulation
+Area4,ThornMazeSecret,left-0,item:VerticalSpread,none,simulation
+Area4,AddressDisruptor2,top-1,left-1,?,simulation
+Area4,AddressDisruptor2,top-1,item:AddressDisruptor2,?,simulation
+Area4,AddressDisruptor2,left-1,top-1,?,simulation
+Area4,AddressDisruptor2,left-1,item:AddressDisruptor2,AddressDisruptor1,simulation
+Area4,TetheredCharge,top-0,left-2,none,simulation
+Area4,TetheredCharge,top-0,item:TetheredCharge,none,simulation
+Area4,TetheredCharge,left-2,top-0,?,simulation
+Area4,TetheredCharge,left-2,item:TetheredCharge,none,simulation
+Area4,Stalagmite Maze,left-1,bottom-2,?,simulation
+Area4,Stalagmite Maze,bottom-2,left-1,?,simulation
+Area4,LairEntrance,left-0,right-0,none,simulation
+Area4,LairEntrance,right-0,left-0,none,simulation
+Area4,ElevatedPools,left-1,right-0,HighJump | Trenchcoat,simulation
+Area4,ElevatedPools,right-0,left-1,HighJump | Trenchcoat,simulation
+Area4,LairVestibule,left-1,right-1,none,simulation
+Area4,LairVestibule,left-1,item:HealthNodeFragment,?,simulation
+Area4,LairVestibule,right-1,left-1,none,simulation
+Area4,LairVestibule,right-1,item:HealthNodeFragment,?,simulation
+Area4,BossFoyer,left-3,left-1,HighJump | Trenchcoat,simulation
+Area4,BossFoyer,left-3,right-0,HighJump | Trenchcoat,simulation
+Area4,BossFoyer,left-1,left-3,none,simulation
+Area4,BossFoyer,left-1,right-0,HighJump | Trenchcoat,simulation
+Area4,BossFoyer,right-0,left-3,none,simulation
+Area4,BossFoyer,right-0,left-1,none,simulation
+Area4,MountainBack,bottom-1,left-0,Gun+HighJump+Nova | Gun+Nova+Trenchcoat,simulation
+Area4,MountainBack,bottom-1,item:PowerNode,?,simulation
+Area4,MountainBack,bottom-1,item:Grapple,?,simulation
+Area4,MountainBack,bottom-1,item:HealthNodeFragment,?,simulation
+Area4,MountainBack,left-0,bottom-1,none,simulation
+Area4,MountainBack,left-0,item:PowerNode,?,simulation
+Area4,MountainBack,left-0,item:Grapple,?,simulation
+Area4,MountainBack,left-0,item:HealthNodeFragment,?,simulation
+Area4,MaintenanceEntrance,bottom-0,right-0,HighJump | Trenchcoat,simulation
+Area4,MaintenanceEntrance,bottom-0,left-0,HighJump | Trenchcoat,simulation
+Area4,MaintenanceEntrance,right-0,bottom-0,none,simulation
+Area4,MaintenanceEntrance,right-0,left-0,HighJump | Trenchcoat,simulation
+Area4,MaintenanceEntrance,left-0,bottom-0,none,simulation
+Area4,MaintenanceEntrance,left-0,right-0,HighJump | Trenchcoat,simulation
+Area4,DroneControl,left-0,right-0,?,simulation
+Area4,DroneControl,right-0,left-0,?,simulation
+Area4,SecretLairRuins,right-0,bottom-0,none,simulation
+Area4,SecretLairRuins,right-0,left-1,?,simulation
+Area4,SecretLairRuins,bottom-0,right-0,HighJump | Trenchcoat,simulation
+Area4,SecretLairRuins,bottom-0,left-1,?,simulation
+Area4,SecretLairRuins,left-1,right-0,?,simulation
+Area4,SecretLairRuins,left-1,bottom-0,?,simulation
+Area4,Area8SecretEntrance,left-0,top-0,HighJump | Trenchcoat,simulation
+Area4,Area8SecretEntrance,left-0,right-0,?,simulation
+Area4,Area8SecretEntrance,top-0,left-0,none,simulation
+Area4,Area8SecretEntrance,top-0,right-0,?,simulation
+Area4,Area8SecretEntrance,right-0,left-0,?,simulation
+Area4,Area8SecretEntrance,right-0,top-0,?,simulation
+Area4,SecretLairShortcut,right-0,left-0,?,simulation
+Area4,SecretLairShortcut,right-0,item:HealthNode,?,simulation
+Area4,SecretLairShortcut,left-0,right-0,?,simulation
+Area4,SecretLairShortcut,left-0,item:HealthNode,?,simulation
+Area4,ImprovedLaunchRoom,left-0,item:EnhancedLaunch,none,simulation
+Area4,CavernOfTheRoses1,left-1,right-0,none,simulation
+Area4,CavernOfTheRoses1,right-0,left-1,none,simulation
+Area4,FloralCloset,left-0,top-0,none,simulation
+Area4,FloralCloset,top-0,left-0,none,simulation
+Area4,HiddenStalagmite,bottom-1,right-0,none,simulation
+Area4,HiddenStalagmite,bottom-1,item:HealthNodeFragment,Drill,simulation
+Area4,HiddenStalagmite,right-0,bottom-1,none,simulation
+Area4,HiddenStalagmite,right-0,item:HealthNodeFragment,Drill,simulation
+Area4,SuspensionOfTheGill,left-1,top-0,none,simulation
+Area4,SuspensionOfTheGill,top-0,left-1,none,simulation
+Area4,FlameThrowerRoom,bottom-0,item:Reflect,none,simulation
+Area4,SecretPassageToTetheredCharge,left-0,right-0,Gun+Nova,simulation
+Area4,SecretPassageToTetheredCharge,right-0,left-0,none,simulation
+Area5,OracaRoom,top-8,left-0,Gun+HighJump | Gun+Trenchcoat,simulation
+Area5,OracaRoom,top-8,bottom-8,none,simulation
+Area5,OracaRoom,top-8,bottom-22,HighJump | Trenchcoat,simulation
+Area5,OracaRoom,top-8,top-22,HighJump | Trenchcoat,simulation
+Area5,OracaRoom,top-8,right-0,HighJump | Trenchcoat,simulation
+Area5,OracaRoom,left-0,top-8,Gun+HighJump | Gun+Trenchcoat,simulation
+Area5,OracaRoom,left-0,bottom-8,Gun+HighJump | Gun+Trenchcoat,simulation
+Area5,OracaRoom,left-0,bottom-22,Gun+HighJump | Gun+Trenchcoat,simulation
+Area5,OracaRoom,left-0,top-22,Gun+HighJump | Gun+Trenchcoat,simulation
+Area5,OracaRoom,left-0,right-0,Gun+HighJump | Gun+Trenchcoat,simulation
+Area5,OracaRoom,bottom-8,top-8,HighJump | Trenchcoat,simulation
+Area5,OracaRoom,bottom-8,left-0,Gun+HighJump | Gun+Trenchcoat,simulation
+Area5,OracaRoom,bottom-8,bottom-22,HighJump | Trenchcoat,simulation
+Area5,OracaRoom,bottom-8,top-22,HighJump | Trenchcoat,simulation
+Area5,OracaRoom,bottom-8,right-0,HighJump | Trenchcoat,simulation
+Area5,OracaRoom,bottom-22,top-8,HighJump | Trenchcoat,simulation
+Area5,OracaRoom,bottom-22,left-0,Gun+HighJump | Gun+Trenchcoat,simulation
+Area5,OracaRoom,bottom-22,bottom-8,HighJump | Trenchcoat,simulation
+Area5,OracaRoom,bottom-22,top-22,HighJump | Trenchcoat,simulation
+Area5,OracaRoom,bottom-22,right-0,HighJump | Trenchcoat,simulation
+Area5,OracaRoom,top-22,top-8,HighJump | Trenchcoat,simulation
+Area5,OracaRoom,top-22,left-0,Gun+HighJump | Gun+Trenchcoat,simulation
+Area5,OracaRoom,top-22,bottom-8,HighJump | Trenchcoat,simulation
+Area5,OracaRoom,top-22,bottom-22,none,simulation
+Area5,OracaRoom,top-22,right-0,HighJump | Trenchcoat,simulation
+Area5,OracaRoom,right-0,top-8,?,simulation
+Area5,OracaRoom,right-0,left-0,?,simulation
+Area5,OracaRoom,right-0,bottom-8,?,simulation
+Area5,OracaRoom,right-0,bottom-22,?,simulation
+Area5,OracaRoom,right-0,top-22,?,simulation
+Area5,Area6Entrance,bottom-0,top-0,?,simulation
+Area5,Area6Entrance,top-0,bottom-0,?,simulation
+Area5,Area1Entrance,right-0,left-0,none,simulation
+Area5,Area1Entrance,right-0,item:Lore,?,simulation
+Area5,Area1Entrance,left-0,right-0,none,simulation
+Area5,Area1Entrance,left-0,item:Lore,?,simulation
+Area5,Area2Entrance,top-0,bottom-0,none,simulation
+Area5,Area2Entrance,bottom-0,top-0,none,simulation
+Area5,Area3Entrance,top-0,bottom-0,none,simulation
+Area5,Area3Entrance,bottom-0,top-0,HighJump | Trenchcoat,simulation
+Area5,Area7Entrance,bottom-0,top-0,HighJump+Trenchcoat | Grapple+Trenchcoat,known
+Area5,Area7Entrance,bottom-0,right-1,none,simulation
+Area5,Area7Entrance,bottom-0,item:Lore,?,simulation
+Area5,Area7Entrance,top-0,bottom-0,?,simulation
+Area5,Area7Entrance,top-0,right-1,?,simulation
+Area5,Area7Entrance,top-0,item:Lore,?,simulation
+Area5,Area7Entrance,right-1,bottom-0,none,simulation
+Area5,Area7Entrance,right-1,top-0,HighJump+Trenchcoat | Grapple+Trenchcoat,known
+Area5,Area7Entrance,right-1,item:Lore,?,simulation
+Area5,Area4Entrance,left-0,right-0,none,simulation
+Area5,Area4Entrance,right-0,left-0,none,simulation
+Area6,SaveRoom1,right-1,left-1,none,simulation
+Area6,SaveRoom1,right-1,left-0,HighJump | Trenchcoat,simulation
+Area6,SaveRoom1,left-1,right-1,none,simulation
+Area6,SaveRoom1,left-1,left-0,HighJump | Trenchcoat,simulation
+Area6,SaveRoom1,left-0,right-1,none,simulation
+Area6,SaveRoom1,left-0,left-1,none,simulation
+Area6,Area1Entrance,left-0,right-0,?,simulation
+Area6,Area1Entrance,right-0,left-0,?,simulation
+Area6,LeftLegShaft,right-12,left-12,none,simulation
+Area6,LeftLegShaft,right-12,left-3,?,simulation
+Area6,LeftLegShaft,right-12,right-3,?,simulation
+Area6,LeftLegShaft,right-12,left-1,?,simulation
+Area6,LeftLegShaft,right-12,right-0,?,simulation
+Area6,LeftLegShaft,right-12,item:HealthNode,?,simulation
+Area6,LeftLegShaft,right-12,item:HealthNodeFragment,?,simulation
+Area6,LeftLegShaft,right-12,item:Lore,?,simulation
+Area6,LeftLegShaft,left-12,right-12,none,simulation
+Area6,LeftLegShaft,left-12,left-3,?,simulation
+Area6,LeftLegShaft,left-12,right-3,?,simulation
+Area6,LeftLegShaft,left-12,left-1,?,simulation
+Area6,LeftLegShaft,left-12,right-0,?,simulation
+Area6,LeftLegShaft,left-12,item:HealthNode,?,simulation
+Area6,LeftLegShaft,left-12,item:HealthNodeFragment,?,simulation
+Area6,LeftLegShaft,left-12,item:Lore,?,simulation
+Area6,LeftLegShaft,left-3,right-12,?,simulation
+Area6,LeftLegShaft,left-3,left-12,?,simulation
+Area6,LeftLegShaft,left-3,right-3,none,simulation
+Area6,LeftLegShaft,left-3,left-1,?,simulation
+Area6,LeftLegShaft,left-3,right-0,?,simulation
+Area6,LeftLegShaft,left-3,item:HealthNode,?,simulation
+Area6,LeftLegShaft,left-3,item:HealthNodeFragment,?,simulation
+Area6,LeftLegShaft,left-3,item:Lore,?,simulation
+Area6,LeftLegShaft,right-3,right-12,?,simulation
+Area6,LeftLegShaft,right-3,left-12,?,simulation
+Area6,LeftLegShaft,right-3,left-3,none,simulation
+Area6,LeftLegShaft,right-3,left-1,?,simulation
+Area6,LeftLegShaft,right-3,right-0,?,simulation
+Area6,LeftLegShaft,right-3,item:HealthNode,?,simulation
+Area6,LeftLegShaft,right-3,item:HealthNodeFragment,?,simulation
+Area6,LeftLegShaft,right-3,item:Lore,?,simulation
+Area6,LeftLegShaft,left-1,right-12,?,simulation
+Area6,LeftLegShaft,left-1,left-12,?,simulation
+Area6,LeftLegShaft,left-1,left-3,none,simulation
+Area6,LeftLegShaft,left-1,right-3,none,simulation
+Area6,LeftLegShaft,left-1,right-0,?,simulation
+Area6,LeftLegShaft,left-1,item:HealthNode,?,simulation
+Area6,LeftLegShaft,left-1,item:HealthNodeFragment,?,simulation
+Area6,LeftLegShaft,left-1,item:Lore,?,simulation
+Area6,LeftLegShaft,right-0,right-12,?,simulation
+Area6,LeftLegShaft,right-0,left-12,?,simulation
+Area6,LeftLegShaft,right-0,left-3,none,simulation
+Area6,LeftLegShaft,right-0,right-3,none,simulation
+Area6,LeftLegShaft,right-0,left-1,?,simulation
+Area6,LeftLegShaft,right-0,item:HealthNode,?,simulation
+Area6,LeftLegShaft,right-0,item:HealthNodeFragment,?,simulation
+Area6,LeftLegShaft,right-0,item:Lore,?,simulation
+Area6,Area7Entrance,right-0,left-0,Trenchcoat,known
+Area6,Area7Entrance,left-0,right-0,Trenchcoat,known
+Area6,RightLegBottomShaft,left-2,right-2,none,simulation
+Area6,RightLegBottomShaft,left-2,right-0,HighJump | Trenchcoat,simulation
+Area6,RightLegBottomShaft,left-2,right-1,HighJump | Trenchcoat,simulation
+Area6,RightLegBottomShaft,right-2,left-2,HighJump | Trenchcoat,simulation
+Area6,RightLegBottomShaft,right-2,right-0,HighJump | Trenchcoat,simulation
+Area6,RightLegBottomShaft,right-2,right-1,HighJump | Trenchcoat,simulation
+Area6,RightLegBottomShaft,right-0,left-2,none,simulation
+Area6,RightLegBottomShaft,right-0,right-2,none,simulation
+Area6,RightLegBottomShaft,right-0,right-1,none,simulation
+Area6,RightLegBottomShaft,right-1,left-2,none,simulation
+Area6,RightLegBottomShaft,right-1,right-2,none,simulation
+Area6,RightLegBottomShaft,right-1,right-0,HighJump | Trenchcoat,simulation
+Area6,Area5Entrance,bottom-1,right-0,none,simulation
+Area6,Area5Entrance,bottom-1,left-0,?,simulation
+Area6,Area5Entrance,right-0,bottom-1,none,simulation
+Area6,Area5Entrance,right-0,left-0,?,simulation
+Area6,Area5Entrance,left-0,bottom-1,?,simulation
+Area6,Area5Entrance,left-0,right-0,?,simulation
+Area6,FeetConnector,right-0,left-0,?,simulation
+Area6,FeetConnector,left-0,right-0,?,simulation
+Area6,HiddenItem,right-0,item:Lore,?,simulation
+Area6,EntranceToMadness,left-1,left-0,?,simulation
+Area6,EntranceToMadness,left-1,top-0,HighJump | Trenchcoat,simulation
+Area6,EntranceToMadness,left-1,item:PowerNodeFragment,?,simulation
+Area6,EntranceToMadness,left-0,left-1,?,simulation
+Area6,EntranceToMadness,left-0,top-0,?,simulation
+Area6,EntranceToMadness,left-0,item:PowerNodeFragment,?,simulation
+Area6,EntranceToMadness,top-0,left-1,none,simulation
+Area6,EntranceToMadness,top-0,left-0,?,simulation
+Area6,EntranceToMadness,top-0,item:PowerNodeFragment,?,simulation
+Area6,FoyerOfInsanity,bottom-3,top-3,HighJump | Trenchcoat,simulation
+Area6,FoyerOfInsanity,bottom-3,top-2,HighJump | Trenchcoat,simulation
+Area6,FoyerOfInsanity,top-3,bottom-3,none,simulation
+Area6,FoyerOfInsanity,top-3,top-2,HighJump | Trenchcoat,simulation
+Area6,FoyerOfInsanity,top-2,bottom-3,none,simulation
+Area6,FoyerOfInsanity,top-2,top-3,HighJump | Trenchcoat,simulation
+Area6,ShaftOfLaughingFaces,bottom-0,left-0,?,simulation
+Area6,ShaftOfLaughingFaces,bottom-0,top-0,HighJump | Trenchcoat,simulation
+Area6,ShaftOfLaughingFaces,left-0,bottom-0,?,simulation
+Area6,ShaftOfLaughingFaces,left-0,top-0,?,simulation
+Area6,ShaftOfLaughingFaces,top-0,bottom-0,none,simulation
+Area6,ShaftOfLaughingFaces,top-0,left-0,?,simulation
+Area6,CorridorOfPsychosis,bottom-1,top-0,HighJump | Trenchcoat,simulation
+Area6,CorridorOfPsychosis,top-0,bottom-1,none,simulation
+Area6,LivingRoomOfIllusion,bottom-0,top-1,HighJump | Trenchcoat,simulation
+Area6,LivingRoomOfIllusion,bottom-0,item:PowerNodeFragment,?,simulation
+Area6,LivingRoomOfIllusion,top-1,bottom-0,HighJump | Trenchcoat,simulation
+Area6,LivingRoomOfIllusion,top-1,item:PowerNodeFragment,?,simulation
+Area6,GuestRoomOfMentalIllness,bottom-0,top-0,HighJump | Trenchcoat,simulation
+Area6,GuestRoomOfMentalIllness,top-0,bottom-0,none,simulation
+Area6,BossFoyer,left-0,bottom-0,none,simulation
+Area6,BossFoyer,left-0,right-0,none,simulation
+Area6,BossFoyer,bottom-0,left-0,none,simulation
+Area6,BossFoyer,bottom-0,right-0,none,simulation
+Area6,BossFoyer,right-0,left-0,none,simulation
+Area6,BossFoyer,right-0,bottom-0,none,simulation
+Area6,BossExit,left-2,right-0,HighJump | Trenchcoat,simulation
+Area6,BossExit,right-0,left-2,none,simulation
+Area6,BossRoom,right-3,right-1,?,simulation
+Area6,BossRoom,right-3,left-3,none,simulation
+Area6,BossRoom,right-3,item:HealthNodeFragment,?,simulation
+Area6,BossRoom,right-1,right-3,none,simulation
+Area6,BossRoom,right-1,left-3,none,simulation
+Area6,BossRoom,right-1,item:HealthNodeFragment,?,simulation
+Area6,BossRoom,left-3,right-3,none,simulation
+Area6,BossRoom,left-3,right-1,?,simulation
+Area6,BossRoom,left-3,item:HealthNodeFragment,?,simulation
+Area6,Peak,left-2,item:TriCone,?,simulation
+Area6,RedCoatChamber,bottom-0,right-0,HighJump | Trenchcoat,simulation
+Area6,RedCoatChamber,bottom-0,item:BlackCoat,?,simulation
+Area6,RedCoatChamber,bottom-0,item:PowerNodeFragment,?,simulation
+Area6,RedCoatChamber,right-0,bottom-0,none,simulation
+Area6,RedCoatChamber,right-0,item:BlackCoat,?,simulation
+Area6,RedCoatChamber,right-0,item:PowerNodeFragment,?,simulation
+Area6,OpheliasAttic,right-2,item:Lore,?,simulation
+Area6,MudroomOfNeurosis,right-0,left-0,none,simulation
+Area6,MudroomOfNeurosis,left-0,right-0,none,simulation
+Area6,Area9Entrance,left-4,top-0,?,simulation
+Area6,Area9Entrance,left-4,right-4,none,simulation
+Area6,Area9Entrance,top-0,left-4,?,simulation
+Area6,Area9Entrance,top-0,right-4,?,simulation
+Area6,Area9Entrance,right-4,left-4,none,simulation
+Area6,Area9Entrance,right-4,top-0,?,simulation
+Area7,Area6Entrance,top-7,right-1,AddressDisruptor1,simulation
+Area7,Area6Entrance,top-7,left-2,AddressDisruptor1,simulation
+Area7,Area6Entrance,top-7,right-2,?,simulation
+Area7,Area6Entrance,top-7,item:RangeNode,?,simulation
+Area7,Area6Entrance,top-7,item:Shards,?,simulation
+Area7,Area6Entrance,top-7,item:TendrilsBottom,?,simulation
+Area7,Area6Entrance,top-7,item:HealthNodeFragment,?,simulation
+Area7,Area6Entrance,right-1,top-7,?,simulation
+Area7,Area6Entrance,right-1,left-2,?,simulation
+Area7,Area6Entrance,right-1,right-2,?,simulation
+Area7,Area6Entrance,right-1,item:RangeNode,?,simulation
+Area7,Area6Entrance,right-1,item:Shards,?,simulation
+Area7,Area6Entrance,right-1,item:TendrilsBottom,?,simulation
+Area7,Area6Entrance,right-1,item:HealthNodeFragment,?,simulation
+Area7,Area6Entrance,left-2,top-7,?,simulation
+Area7,Area6Entrance,left-2,right-1,?,simulation
+Area7,Area6Entrance,left-2,right-2,?,simulation
+Area7,Area6Entrance,left-2,item:RangeNode,?,simulation
+Area7,Area6Entrance,left-2,item:Shards,?,simulation
+Area7,Area6Entrance,left-2,item:TendrilsBottom,?,simulation
+Area7,Area6Entrance,left-2,item:HealthNodeFragment,?,simulation
+Area7,Area6Entrance,right-2,top-7,?,simulation
+Area7,Area6Entrance,right-2,right-1,?,simulation
+Area7,Area6Entrance,right-2,left-2,?,simulation
+Area7,Area6Entrance,right-2,item:RangeNode,?,simulation
+Area7,Area6Entrance,right-2,item:Shards,?,simulation
+Area7,Area6Entrance,right-2,item:TendrilsBottom,?,simulation
+Area7,Area6Entrance,right-2,item:HealthNodeFragment,?,simulation
+Area7,Area5Entrance,right-1,left-0,HighJump | Trenchcoat,simulation
+Area7,Area5Entrance,right-1,bottom-1,none,simulation
+Area7,Area5Entrance,right-1,left-1,?,simulation
+Area7,Area5Entrance,left-0,right-1,none,simulation
+Area7,Area5Entrance,left-0,bottom-1,none,simulation
+Area7,Area5Entrance,left-0,left-1,?,simulation
+Area7,Area5Entrance,bottom-1,right-1,none,simulation
+Area7,Area5Entrance,bottom-1,left-0,HighJump | Trenchcoat,simulation
+Area7,Area5Entrance,bottom-1,left-1,?,simulation
+Area7,Area5Entrance,left-1,right-1,?,simulation
+Area7,Area5Entrance,left-1,left-0,?,simulation
+Area7,Area5Entrance,left-1,bottom-1,?,simulation
+Area7,DeformedTraceBossRoom,left-1,top-0,?,simulation
+Area7,DeformedTraceBossRoom,top-0,left-1,?,simulation
+Area7,WestTowerLevel1,bottom-0,right-3,?,simulation
+Area7,WestTowerLevel1,bottom-0,left-3,none,simulation
+Area7,WestTowerLevel1,bottom-0,left-1,HighJump | Trenchcoat,simulation
+Area7,WestTowerLevel1,bottom-0,item:PowerNodeFragment,?,simulation
+Area7,WestTowerLevel1,right-3,bottom-0,?,simulation
+Area7,WestTowerLevel1,right-3,left-3,?,simulation
+Area7,WestTowerLevel1,right-3,left-1,?,simulation
+Area7,WestTowerLevel1,right-3,item:PowerNodeFragment,?,simulation
+Area7,WestTowerLevel1,left-3,bottom-0,none,simulation
+Area7,WestTowerLevel1,left-3,right-3,?,simulation
+Area7,WestTowerLevel1,left-3,left-1,HighJump | Trenchcoat,simulation
+Area7,WestTowerLevel1,left-3,item:PowerNodeFragment,?,simulation
+Area7,WestTowerLevel1,left-1,bottom-0,none,simulation
+Area7,WestTowerLevel1,left-1,right-3,?,simulation
+Area7,WestTowerLevel1,left-1,left-3,none,simulation
+Area7,WestTowerLevel1,left-1,item:PowerNodeFragment,?,simulation
+Area7,WesternHangarEntrance,right-1,right-4,none,simulation
+Area7,WesternHangarEntrance,right-1,item:Lore,?,simulation
+Area7,WesternHangarEntrance,right-1,item:HealthNodeFragment,?,simulation
+Area7,WesternHangarEntrance,right-4,right-1,?,simulation
+Area7,WesternHangarEntrance,right-4,item:Lore,?,simulation
+Area7,WesternHangarEntrance,right-4,item:HealthNodeFragment,?,simulation
+Area7,HangarAccess,right-0,bottom-0,none,simulation
+Area7,HangarAccess,bottom-0,right-0,?,simulation
+Area7,Area4Entrance,right-2,left-0,?,simulation
+Area7,Area4Entrance,right-2,left-2,AddressDisruptor1,simulation
+Area7,Area4Entrance,left-0,right-2,HighJump | Trenchcoat,simulation
+Area7,Area4Entrance,left-0,left-2,AddressDisruptor1+HighJump | AddressDisruptor1+Trenchcoat,simulation
+Area7,Area4Entrance,left-2,right-2,AddressDisruptor1,simulation
+Area7,Area4Entrance,left-2,left-0,?,simulation
+Area7,SaveRoom1,left-1,right-1,none,simulation
+Area7,SaveRoom1,right-1,left-1,none,simulation
+Area7,HangarAttic,right-0,item:HealthNode,?,simulation
+Area7,HangarAttic,right-0,item:PowerNode,?,simulation
+Area7,Hangar,top-0,right-1,none,simulation
+Area7,Hangar,top-0,left-1,AddressDisruptor1,simulation
+Area7,Hangar,top-0,item:GlitchBomb,?,simulation
+Area7,Hangar,right-1,top-0,HighJump | Trenchcoat,simulation
+Area7,Hangar,right-1,left-1,AddressDisruptor1,simulation
+Area7,Hangar,right-1,item:GlitchBomb,?,simulation
+Area7,Hangar,left-1,top-0,AddressDisruptor1+HighJump | AddressDisruptor1+Trenchcoat,simulation
+Area7,Hangar,left-1,right-1,AddressDisruptor1,simulation
+Area7,Hangar,left-1,item:GlitchBomb,?,simulation
+Area7,DeformedTraceBossFoyer,bottom-0,left-0,none,simulation
+Area7,DeformedTraceBossFoyer,left-0,bottom-0,none,simulation
+Area7,HangarBasementEntrance,left-2,left-0,?,simulation
+Area7,HangarBasementEntrance,left-2,right-2,AddressDisruptor1+HighJump | AddressDisruptor1+Trenchcoat,simulation
+Area7,HangarBasementEntrance,left-2,item:Lore,?,simulation
+Area7,HangarBasementEntrance,left-0,left-2,?,simulation
+Area7,HangarBasementEntrance,left-0,right-2,?,simulation
+Area7,HangarBasementEntrance,left-0,item:Lore,?,simulation
+Area7,HangarBasementEntrance,right-2,left-2,AddressDisruptor1+HighJump | AddressDisruptor1+Trenchcoat,simulation
+Area7,HangarBasementEntrance,right-2,left-0,?,simulation
+Area7,HangarBasementEntrance,right-2,item:Lore,?,simulation
+Area7,HangarFoyer,left-2,right-2,none,simulation
+Area7,HangarFoyer,left-2,item:DistortionField,?,simulation
+Area7,HangarFoyer,right-2,left-2,none,simulation
+Area7,HangarFoyer,right-2,item:DistortionField,?,simulation
+Area7,WestTowerLevel2,right-1,top-0,HighJump | Trenchcoat,simulation
+Area7,WestTowerLevel2,right-1,left-1,none,simulation
+Area7,WestTowerLevel2,top-0,right-1,none,simulation
+Area7,WestTowerLevel2,top-0,left-1,none,simulation
+Area7,WestTowerLevel2,left-1,right-1,none,simulation
+Area7,WestTowerLevel2,left-1,top-0,HighJump | Trenchcoat,simulation
+Area7,WestTowerLevel3,top-3,bottom-1,?,simulation
+Area7,WestTowerLevel3,top-3,left-0,?,simulation
+Area7,WestTowerLevel3,top-3,item:Lore,?,simulation
+Area7,WestTowerLevel3,bottom-1,top-3,?,simulation
+Area7,WestTowerLevel3,bottom-1,left-0,?,simulation
+Area7,WestTowerLevel3,bottom-1,item:Lore,?,simulation
+Area7,WestTowerLevel3,left-0,top-3,?,simulation
+Area7,WestTowerLevel3,left-0,bottom-1,?,simulation
+Area7,WestTowerLevel3,left-0,item:Lore,?,simulation
+Area7,SpitbugBossFoyer,bottom-0,left-0,none,simulation
+Area7,SpitbugBossFoyer,bottom-0,right-0,none,simulation
+Area7,SpitbugBossFoyer,left-0,bottom-0,none,simulation
+Area7,SpitbugBossFoyer,left-0,right-0,none,simulation
+Area7,SpitbugBossFoyer,right-0,bottom-0,none,simulation
+Area7,SpitbugBossFoyer,right-0,left-0,none,simulation
+Area7,SpitBugBossRoom,right-1,left-1,?,simulation
+Area7,SpitBugBossRoom,left-1,right-1,?,simulation
+Area7,DroneTeleportRoom,right-0,right-1,?,simulation
+Area7,DroneTeleportRoom,right-0,item:DroneTeleport,?,simulation
+Area7,DroneTeleportRoom,right-1,right-0,?,simulation
+Area7,DroneTeleportRoom,right-1,item:DroneTeleport,?,simulation
+Area7,DistortionFieldRoom,right-0,item:HealthNode,?,simulation
+Area7,Level1Secret,left-0,item:Lore,?,simulation
+Area8,Area4Entrance,left-1,right-1,?,simulation
+Area8,Area4Entrance,left-1,top-3,?,simulation
+Area8,Area4Entrance,left-1,item:Lore,?,simulation
+Area8,Area4Entrance,right-1,left-1,?,simulation
+Area8,Area4Entrance,right-1,top-3,?,simulation
+Area8,Area4Entrance,right-1,item:Lore,?,simulation
+Area8,Area4Entrance,top-3,left-1,?,simulation
+Area8,Area4Entrance,top-3,right-1,?,simulation
+Area8,Area4Entrance,top-3,item:Lore,?,simulation
+Area8,ArcadeAttic,bottom-2,top-1,?,simulation
+Area8,ArcadeAttic,top-1,bottom-2,?,simulation
+Area8,TransitionRoom,bottom-0,right-0,none,simulation
+Area8,TransitionRoom,bottom-0,item:PowerNode,?,simulation
+Area8,TransitionRoom,right-0,bottom-0,none,simulation
+Area8,TransitionRoom,right-0,item:PowerNode,?,simulation
+Area8,TopLeftCorner,left-1,right-0,?,simulation
+Area8,TopLeftCorner,right-0,left-1,none,simulation
+Area8,Attic,left-0,bottom-1,?,simulation
+Area8,Attic,bottom-1,left-0,?,simulation
+Area8,KeyChamber,left-2,top-0,?,simulation
+Area8,KeyChamber,left-2,item:BreachSuppressor,?,simulation
+Area8,KeyChamber,left-2,item:Lore,?,simulation
+Area8,KeyChamber,top-0,left-2,none,simulation
+Area8,KeyChamber,top-0,item:BreachSuppressor,?,simulation
+Area8,KeyChamber,top-0,item:Lore,?,simulation
+Area8,Cellar,left-0,right-0,none,simulation
+Area8,Cellar,left-0,bottom-3,none,simulation
+Area8,Cellar,right-0,left-0,none,simulation
+Area8,Cellar,right-0,bottom-3,none,simulation
+Area8,Cellar,bottom-3,left-0,none,simulation
+Area8,Cellar,bottom-3,right-0,none,simulation
+Area8,BasementAccess1,top-0,right-4,none,simulation
+Area8,BasementAccess1,top-0,item:Lore,?,simulation
+Area8,BasementAccess1,right-4,top-0,?,simulation
+Area8,BasementAccess1,right-4,item:Lore,?,simulation
+Area8,BasementAccess2,left-0,left-2,none,simulation
+Area8,BasementAccess2,left-2,left-0,?,simulation
+Area8,BasementAccess3,right-0,left-2,none,simulation
+Area8,BasementAccess3,left-2,right-0,?,simulation
+Area8,SaveRoom3,right-1,left-1,none,simulation
+Area8,SaveRoom3,right-1,left-0,?,simulation
+Area8,SaveRoom3,left-1,right-1,none,simulation
+Area8,SaveRoom3,left-1,left-0,?,simulation
+Area8,SaveRoom3,left-0,right-1,none,simulation
+Area8,SaveRoom3,left-0,left-1,none,simulation
+Area8,VerdantCavern,right-0,bottom-1,none,simulation
+Area8,VerdantCavern,right-0,item:HealthNodeFragment,?,simulation
+Area8,VerdantCavern,right-0,item:Swim,?,simulation
+Area8,VerdantCavern,bottom-1,right-0,?,simulation
+Area8,VerdantCavern,bottom-1,item:HealthNodeFragment,?,simulation
+Area8,VerdantCavern,bottom-1,item:Swim,?,simulation
+Area8,SecretAccess,top-2,bottom-0,none,simulation
+Area8,SecretAccess,bottom-0,top-2,HighJump | Trenchcoat,simulation
+Area8,BreachSuppressorRoom,top-0,item:RedCoat,?,simulation
+Area8,BreachSuppressorRoom,top-0,item:PowerNodeFragment,?,simulation
+Area8,Area4SecretEntrance,left-0,right-0,none,simulation
+Area8,Area4SecretEntrance,right-0,left-0,none,simulation
+Area9,Area6Entrance,left-0,bottom-0,none,simulation
+Area9,Area6Entrance,bottom-0,left-0,none,simulation
+Area9,AthetosFoyer,right-1,right-0,?,simulation
+Area9,AthetosFoyer,right-0,right-1,none,simulation
+Area9,AthetosFoyer2,left-1,right-1,none,simulation
+Area9,AthetosFoyer2,left-1,left-0,?,simulation
+Area9,AthetosFoyer2,right-1,left-1,none,simulation
+Area9,AthetosFoyer2,right-1,left-0,?,simulation
+Area9,AthetosFoyer2,left-0,left-1,none,simulation
+Area9,AthetosFoyer2,left-0,right-1,none,simulation
+Area9,AthetosFoyer3,left-2,left-0,?,simulation
+Area9,AthetosFoyer3,left-0,left-2,?,simulation
+Area9,SentinelShaft,right-2,left-0,?,simulation
+Area9,SentinelShaft,left-0,right-2,?,simulation
+Area9,BiofluxShaft2,left-2,top-0,?,simulation
+Area9,BiofluxShaft2,left-2,right-2,none,simulation
+Area9,BiofluxShaft2,top-0,left-2,none,simulation
+Area9,BiofluxShaft2,top-0,right-2,none,simulation
+Area9,BiofluxShaft2,right-2,left-2,none,simulation
+Area9,BiofluxShaft2,right-2,top-0,?,simulation
+Area9,BiofluxShaft1,right-1,right-0,?,simulation
+Area9,BiofluxShaft1,right-1,item:HealthNode,?,simulation
+Area9,BiofluxShaft1,right-0,right-1,none,simulation
+Area9,BiofluxShaft1,right-0,item:HealthNode,HighJump | Trenchcoat,simulation
+Area9,RedEjaculateRoom,bottom-0,left-0,HighJump | Trenchcoat,simulation
+Area9,RedEjaculateRoom,bottom-0,right-0,?,simulation
+Area9,RedEjaculateRoom,left-0,bottom-0,none,simulation
+Area9,RedEjaculateRoom,left-0,right-0,?,simulation
+Area9,RedEjaculateRoom,right-0,bottom-0,none,simulation
+Area9,RedEjaculateRoom,right-0,left-0,HighJump | Trenchcoat,simulation
+Area9,HybridRoom,left-0,right-0,none,simulation
+Area9,HybridRoom,left-0,item:SizeNode,?,simulation
+Area9,HybridRoom,right-0,left-0,none,simulation
+Area9,HybridRoom,right-0,item:SizeNode,?,simulation
+Area9,OrangeNicknacks,left-2,left-0,?,simulation
+Area9,OrangeNicknacks,left-0,left-2,none,simulation
+Area9,SecurityWormRoom,right-0,left-0,none,simulation
+Area9,SecurityWormRoom,left-0,right-0,none,simulation
+Area9,BlueAndPurpleCorridor,right-0,left-0,?,simulation
+Area9,BlueAndPurpleCorridor,right-0,top-1,HighJump | Trenchcoat,simulation
+Area9,BlueAndPurpleCorridor,right-0,item:Lore,?,simulation
+Area9,BlueAndPurpleCorridor,left-0,right-0,?,simulation
+Area9,BlueAndPurpleCorridor,left-0,top-1,?,simulation
+Area9,BlueAndPurpleCorridor,left-0,item:Lore,none,simulation
+Area9,BlueAndPurpleCorridor,top-1,right-0,none,simulation
+Area9,BlueAndPurpleCorridor,top-1,left-0,?,simulation
+Area9,BlueAndPurpleCorridor,top-1,item:Lore,?,simulation
+Area9,HiddenAreaEntrance,right-0,left-0,none,simulation
+Area9,HiddenAreaEntrance,left-0,right-0,none,simulation
+Area9,HiddenAreaShaft,right-0,right-2,?,simulation
+Area9,HiddenAreaShaft,right-2,right-0,?,simulation
+Area9,SecretItem,left-0,item:Scythe,none,simulation
+Area9,BossFoyerShaft,bottom-0,left-1,?,simulation
+Area9,BossFoyerShaft,bottom-0,top-0,?,simulation
+Area9,BossFoyerShaft,bottom-0,item:Lore,?,simulation
+Area9,BossFoyerShaft,left-1,bottom-0,none,simulation
+Area9,BossFoyerShaft,left-1,top-0,?,simulation
+Area9,BossFoyerShaft,left-1,item:Lore,?,simulation
+Area9,BossFoyerShaft,top-0,bottom-0,?,simulation
+Area9,BossFoyerShaft,top-0,left-1,?,simulation
+Area9,BossFoyerShaft,top-0,item:Lore,?,simulation
+Area9,Bioflux2Secret,left-0,item:PowerNodeFragment,?,simulation
+Area9,Bioflux2Secret,left-0,item:Lore,?,simulation

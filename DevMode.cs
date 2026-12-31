@@ -266,6 +266,14 @@ static class DevMode
         var save = Traverse.Create(Game).Method("GetCurrentSave").GetValue();
         var now = owned.SetEquals(Held(save)) ? owned : new HashSet<string>(Held(save));
 
+        // The drone leaving through a door is not Trace getting through. Stay with the room it left, so
+        // a Drone Teleport afterwards is logged as leaving by the drone's door.
+        if (t.Method("GetHero").GetValue() != t.Method("GetTrace").GetValue() && room != current)
+        {
+            owned = now;
+            return;
+        }
+
         if (room != current)
         {
             string arrived = Label(room, x, y);
